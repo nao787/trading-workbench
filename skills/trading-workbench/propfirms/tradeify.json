@@ -1,0 +1,118 @@
+{
+  "name": "Tradeify",
+  "slug": "tradeify",
+  "market": [
+    "futures"
+  ],
+  "website": "https://www.tradeify.co",
+  "sources": [
+    {
+      "url": "https://help.tradeify.co/en/articles/12268167-essential-trading-rules-overview",
+      "what": "essential trading rules overview (article dated 2026-10-17)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.tradeify.co/en/articles/13252431-select-vs-growth-choosing-your-evaluation-type",
+      "what": "SELECT vs Growth evaluation comparison (article dated 2026-10-16)",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "Tradovate"
+  ],
+  "data_feed": null,
+  "instruments": "CME futures; 10 micros count as 1 mini toward the contract limit",
+  "account_models": [
+    {
+      "name": "SELECT Evaluation 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "never on evaluation accounts",
+        "notes": "Floor trails the highest end-of-day balance, moves up only, recalculated at market close, but is enforced in real time against net liquidation value including unrealized P&L."
+      },
+      "daily_loss_limit": "none",
+      "consistency_rule": "40% (no single day more than 40% of total profit)",
+      "min_trading_days": 3,
+      "max_contracts": "4 minis (40 micros)",
+      "time_limit_days": "none",
+      "price": null,
+      "price_note": "Price not recorded: see the official page.",
+      "notes": "Other sizes: 25K target 1500, drawdown 1000; 100K 6000/3000; 150K 9000/4500. After passing the trader chooses a payout policy (Flex or Daily)."
+    },
+    {
+      "name": "Growth Evaluation 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "never on evaluation accounts",
+        "notes": "Same mechanism as SELECT."
+      },
+      "daily_loss_limit": 1250,
+      "consistency_rule": null,
+      "min_trading_days": 1,
+      "max_contracts": "4 minis (40 micros)",
+      "time_limit_days": "none",
+      "price": null,
+      "price_note": "Price not recorded: see the official page.",
+      "notes": "Daily loss limit is a soft breach (trading stops for the day, account not failed). Other sizes: 25K target 1500, DD 1000, DLL 600; 100K 6000/3500/2500; 150K 9000/5000/3750."
+    },
+    {
+      "name": "Simulated funded accounts (Select / Growth / Lightning)",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": null,
+        "includes_unrealized": true,
+        "locks_at": "example given: a 50K Growth funded account with 2000 drawdown locks its floor at 50,100 once its end-of-day balance reaches 52,100",
+        "notes": "Enforced in real time."
+      },
+      "daily_loss_limit": "varies by plan and size (e.g. Growth 50K 1250, Select Daily 50K 1000; Select Flex none; Lightning 25K none)",
+      "consistency_rule": "Growth funded 35%; Lightning funded 20% first payout, 25% second, 30% from the third (accounts bought after 2025-09-12)",
+      "min_trading_days": null,
+      "max_contracts": "4/8/12 minis for 50K/100K/150K, 1 for 25K",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    }
+  ],
+  "funded_stage": {
+    "profit_split": null,
+    "payout_conditions": "Winning/profitable days required per payout cycle: Select Daily none, Select Flex 5, Growth 5, Lightning none. At least 1 trade per week on all accounts. On funded accounts payout requests require more than 50% of trades AND more than 50% of profit from trades held longer than 10 seconds.",
+    "min_payout": null,
+    "payout_frequency": "daily for Select Daily; otherwise per cycle",
+    "payout_cap_note": null,
+    "lifetime_payout_limit_note": "Elite Live program mentioned: 3 payouts on a single account or 10 total since the last live transition."
+  },
+  "trading_rules": {
+    "news_trading": "allowed",
+    "overnight_holding": "forbidden",
+    "must_flat_before": "4:45 PM ET (12:59 PM ET on early-close days); positions left open are closed automatically without penalty",
+    "bots_ea_policy": "Algorithmic trading allowed if you own the strategy exclusively, it is not shared with other traders/firms, it is not high-frequency, and you can prove ownership on request. HFT bots are prohibited.",
+    "copy_trading_policy": "Hedging across multiple accounts is prohibited; copying policy not otherwise read.",
+    "scalping_limits": "Microscalping check applies to funded accounts only: over 50% of trades AND of profit must come from trades held longer than 10 seconds (payout condition).",
+    "other_prohibited": [
+      "hedging, including opposing positions on correlated products",
+      "exploiting platform errors or price/system delays"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "prices",
+    "profit split",
+    "payout caps and minimum payout",
+    "US client eligibility",
+    "data feed",
+    "daily loss limit article (not read)",
+    "Lightning evaluation details"
+  ]
+}

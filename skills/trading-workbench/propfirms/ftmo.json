@@ -1,0 +1,166 @@
+{
+  "name": "FTMO",
+  "slug": "ftmo",
+  "market": [
+    "forex-cfd",
+    "futures"
+  ],
+  "website": "https://ftmo.com",
+  "sources": [
+    {
+      "url": "https://ftmo.com/en/trading-objectives/",
+      "what": "trading objectives (1-Step, 2-Step, Instant)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/2-step-challenge/",
+      "what": "2-Step page",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/",
+      "what": "payout FAQ",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/faq/which-platforms-can-i-use-for-trading/",
+      "what": "platforms FAQ",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/faq/what-are-the-account-specifications/",
+      "what": "leverage / specs FAQ",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/faq/ftmo-swing-account-type/",
+      "what": "Swing vs Standard account type",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/faq/who-can-join-ftmo/",
+      "what": "eligibility, US routing, restricted countries",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/forbidden-trading-practices/",
+      "what": "forbidden trading practices",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/faq/can-i-trade-news/",
+      "what": "news FAQ (search snippet only)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://ftmo.com/en/faq/can-i-hold-positions-overnight-or-over-the-weekend/",
+      "what": "overnight/weekend FAQ (search snippet only)",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "MetaTrader 4",
+    "MetaTrader 5",
+    "cTrader",
+    "TradingView"
+  ],
+  "data_feed": null,
+  "instruments": "CFDs (forex, indices, metals, etc.) on simulated capital; FTMO also has a separate Futures product (NinjaTrader, Tradovate, TradingView) with different rules not covered here",
+  "account_models": [
+    {
+      "name": "1-Step Challenge",
+      "start_balance": 100000,
+      "profit_target": "10% (challenge only, none on funded account)",
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "10% max loss (trails highest end-of-day balance, can only rise)",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Resets to 90% of initial capital after a reward withdrawal on a new account. Based on end-of-day balance per page."
+      },
+      "daily_loss_limit": "3% of initial capital, reset 00:00 CE(S)T from prior day's balance",
+      "consistency_rule": "Best Day <= 50% of total profit (accounts ordered on/after 2026-10-12); legacy accounts: Best Day <= 50% of positive days' profit",
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Fee shown as refundable after success; amounts not read. Other sizes scale (examples 50K/100K, up to 200K)."
+    },
+    {
+      "name": "2-Step Challenge",
+      "start_balance": 100000,
+      "profit_target": "10% Challenge, 5% Verification (Swing accounts bought on/after 2026-12-17 from selected countries: 10% / 6%)",
+      "drawdown": {
+        "type": "static",
+        "amount": "10% max loss, measured from initial capital",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": null
+      },
+      "daily_loss_limit": "5% of initial capital, reset 00:00 CE(S)T (Swing accounts from selected countries: 3%)",
+      "consistency_rule": null,
+      "min_trading_days": 4,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Trading period unlimited. Fee refundable (100%) after success; amounts not read."
+    },
+    {
+      "name": "Instant Account",
+      "start_balance": 100000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-intraday",
+        "amount": "10% max loss, trails highest closed-trade balance, can only rise",
+        "includes_unrealized": false,
+        "locks_at": null,
+        "notes": "Does not reset on reward withdrawal; withdrawal must not breach the limit."
+      },
+      "daily_loss_limit": "3% of initial capital, reset 00:00 CE(S)T",
+      "consistency_rule": "Best Day <= 30% of total profit; measured again after a reward withdrawal",
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "1-Step and Instant: 90%; 2-Step: 80%, 90% with Scaling Plan or Premium Programme conditions",
+    "payout_conditions": "Payout request possible from day 14 after first trade; all positions and pending orders closed; all objectives met; Instant account needs approved FTMO Identity. FTMO answers in 1-2 business days. Accounts are simulated; rewards are on simulated profit.",
+    "min_payout": "USD 20 closed profit (bank wire, Visa Direct, Mastercard Send); USD 50 for crypto",
+    "payout_frequency": "On request from day 14; no fixed schedule stated on that page. 2-Step reward can be rolled over (rolled-over amount paid at 100%).",
+    "payout_cap_note": "Visa Direct/Mastercard Send up to 20,000 USD, Skrill up to 3,000 USD per that page",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "restricted: Standard accounts on the funded FTMO Account block order execution 2 min before/after selected news on affected symbols; no restriction in Challenge/Verification phase and none on Swing accounts",
+    "overnight_holding": "allowed",
+    "must_flat_before": "Standard funded account: must close before market breaks longer than 2 hours (incl. weekend); no restriction in evaluation or on Swing accounts (Swing only in 2-Step)",
+    "bots_ea_policy": "EAs not banned; prohibited if hyperactive (over 2,000 server requests per day) or if tools/AI give an unfair or manipulative edge. Source for third-party EA risk is the Futures FAQ.",
+    "copy_trading_policy": "CFD page does not address copy trading directly; third-party trading or coordinated trading on your account is forbidden, accounts are for personal use. Futures pages allow copying between your own accounts only.",
+    "scalping_limits": null,
+    "other_prohibited": [
+      "hedging/opposing positions used to bypass Best Day or consistency rules",
+      "opposing positions across connected accounts for manipulation",
+      "exploiting pricing errors, delayed or slow data feeds, ultra-high-speed tools",
+      "overleveraging, one-sided bets, account rolling",
+      "gap trading ahead of major news/earnings or within 2 hours before a 2h+ market close",
+      "Standard base leverage 1:100 (Swing 1:30), cannot be raised"
+    ]
+  },
+  "us_note": "Not offered directly to US clients; US clients use the affiliated entity at ftmo.oanda.com. Search snippet from FTMO FAQ lists Arkansas, Delaware, Louisiana, Montana, South Carolina as not accepted (snippet only, verify).",
+  "confidence": "medium",
+  "missing": [
+    "account sizes and prices (pricing section not readable)",
+    "1-Step min trading days and time limit (none listed on objectives page)",
+    "2-Step consistency rule (none listed)",
+    "whether 1-Step/Instant daily loss is balance- or equity-based (page says 'from prior day's balance')",
+    "full CFD copy-trading and EA wording (CFD terms PDF not read)",
+    "leverage on non-forex instruments (indices 1:50 normal / 1:15 Swing seen only in a blog snippet)",
+    "news FAQ and overnight FAQ read via search snippets only",
+    "Challenge terms (cdn.ftmo.com, updated 2026-10-12) not read in full"
+  ]
+}

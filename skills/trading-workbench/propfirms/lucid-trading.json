@@ -1,0 +1,194 @@
+{
+  "name": "Lucid Trading",
+  "slug": "lucid-trading",
+  "market": [
+    "futures"
+  ],
+  "website": "https://lucidtrading.com",
+  "sources": [
+    {
+      "url": "https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account",
+      "what": "LucidFlex evaluation",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/12945795-lucidflex-funded-account",
+      "what": "LucidFlex funded",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts",
+      "what": "LucidFlex payouts",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts",
+      "what": "LucidPro payouts",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/12890136-lucidpro-drawdown",
+      "what": "LucidPro drawdown (search snippet only)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/16226068-lucidpro-customization",
+      "what": "LucidPro DLL setting",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/12890164-luciddirect-payout-objectives",
+      "what": "LucidDirect payouts",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/16558826-new-live-structure",
+      "what": "Live structure",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/11404729-allowed-trading-times",
+      "what": "Trading times / flat time",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/11404728-other-trading-activities",
+      "what": "News, bots, copy trading",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/11404736-prohibited-high-frequency-trading",
+      "what": "HFT",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/11404742-prohibited-microscalping",
+      "what": "Microscalping",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.lucidtrading.com/en/articles/11404636-restricted-countries",
+      "what": "Restricted countries",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "Tradovate",
+    "Rithmic-based platforms"
+  ],
+  "data_feed": null,
+  "instruments": "CME futures, minis and micros (some volatile contracts have reduced sizing)",
+  "account_models": [
+    {
+      "name": "LucidFlex 50K (eval and funded)",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Funded page says EOD trailing; eval page does not state type. Sizes: 25K target 1250/MLL 1000; 100K 6000/3000; 150K 9000/4500."
+      },
+      "daily_loss_limit": "Optional On/Off chosen at checkout; amount not read",
+      "consistency_rule": "Evaluation only: 40% (50% via checkout add-on). None on funded.",
+      "min_trading_days": "3 days at 40% consistency, 2 with 50% add-on",
+      "max_contracts": "25K 2 mini/20 micro; 50K 4/40; 100K 6/60; 150K 10/100",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "One-time fee, no activation fee, no time limit; amount not read."
+    },
+    {
+      "name": "LucidPro 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": null,
+        "locks_at": "MLL locks at 50100 after balance passes initial trail balance 52100 (50K)",
+        "notes": "From search snippet of official drawdown page."
+      },
+      "daily_loss_limit": "Evaluation fixed DLL 1200 (50K) when DLL setting is On; soft breach (locked until next session). DLL Off costs more and pays regular EOD payouts; DLL On enables On-Demand intraday payouts.",
+      "consistency_rule": "Payout stage: largest day <= 40% of cycle profit. Eval consistency not verified.",
+      "min_trading_days": null,
+      "max_contracts": "4 minis / 40 micros (50K)",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    },
+    {
+      "name": "LucidDirect (no evaluation, instant funded)",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Not read."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": "Payout cycle: largest day <= 20% of cycle profit",
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Premium priced per Lucid FAQ snippet; amount not read."
+    },
+    {
+      "name": "LucidDaily / LucidMaxx (other programs)",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "LucidDaily offers intraday or EOD drawdown option per snippet; not read in detail."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "News trading on LucidDaily is a hard breach."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "90/10 (LucidPro accounts bought/reset before 2025-11-28 got 100% of first 10000)",
+    "payout_conditions": "Flex: positive cycle net profit and min daily profit on 5 separate days (25K 100, 50K 150, 100K 200, 150K 250), no buffer, no consistency. Pro: cycle profit goal (250/500/750/1000), consistency <= 40%, balance above buffer (initial MLL + 100). Direct: profit goal per cycle (50K 3000 then 2500), consistency <= 20%. Requests are final.",
+    "min_payout": 500,
+    "payout_frequency": "No fixed window; request any day once criteria met; funds within 2 business days",
+    "payout_cap_note": "Flex per request 25K 1000 / 50K 2000 / 100K 2500 / 150K 3000. Pro payout 1: 1000/2000/2500/3000, payout 2+: 1500/2500/3000/3500. Direct 50K 2000 (payouts 1-3), 2500 (4-5).",
+    "lifetime_payout_limit_note": "Up to 5 payouts per funded account, then review pool for LucidLive (risk team discretion; $0 start, daily payouts, no DLL/consistency, EOD MLL, optional cashout of 50% of live starting balance)."
+  },
+  "trading_rules": {
+    "news_trading": "allowed",
+    "overnight_holding": "forbidden",
+    "must_flat_before": "4:45 PM ET Mon-Fri on sim accounts (auto-closed); LucidLive: 4:45 PM ET Tradovate, 4:15 PM ET Rithmic",
+    "bots_ea_policy": "Automated systems permitted if they follow rules; trader fully responsible. Third-party software/AI giving unfair advantage banned per terms (snippet); LucidDirect agreement (May 2025) stricter: third-party automated software prohibited without approval. HFT prohibited (warning, then profit removal and ban).",
+    "copy_trading_policy": "Trade copiers permitted under same conditions as bots; hedging via copiers is still banned.",
+    "scalping_limits": "Genuine scalping allowed; microscalping flagged if over 50% of profit comes from trades held 5 seconds or less.",
+    "other_prohibited": [
+      "hedging incl. across accounts, correlated instruments, other firms (live: permanent ban)",
+      "HFT",
+      "microscalping",
+      "news trading only on LucidDaily (hard breach)",
+      "martingaling discouraged"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "prices",
+    "LucidFlex eval drawdown type/DLL amounts",
+    "LucidDirect and LucidDaily account parameters",
+    "LucidPro eval consistency and min days",
+    "data feed and platform list",
+    "terms of use page blocked (403); bot/copy statement for terms only via search snippet",
+    "Flex payout cap wording inconsistent (50% of balance vs profit)"
+  ]
+}

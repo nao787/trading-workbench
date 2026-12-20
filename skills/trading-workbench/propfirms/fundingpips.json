@@ -1,0 +1,103 @@
+{
+  "name": "FundingPips",
+  "slug": "fundingpips",
+  "market": [
+    "forex-cfd"
+  ],
+  "website": "https://fundingpips.com",
+  "sources": [
+    {
+      "url": "https://help.fundingpips.com/hc/en-us/articles/34502027344017-2-Step-Pro-Model",
+      "what": "2 Step Pro model summary (read from the rendered page; text extraction was blocked)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundingpips.com/hc/en-us/articles/51307058233361-FundingPips-Legacy-Rules",
+      "what": "Legacy rules (snippet only, fetch 403); page not read, listed for the change watcher only"
+    },
+    {
+      "url": "https://help.fundingpips.com/en/articles/8535998-can-i-hold-trades-during-the-news-and-over-the-weekend",
+      "what": "news and weekend holding (snippet only, fetch 403); page not read, listed for the change watcher only"
+    },
+    {
+      "url": "https://fundingpips.com/blog/1-step-vs-2-step-pro-2-step-standard",
+      "what": "FundingPips blog comparing models (snippet only); page not read, listed for the change watcher only",
+      "manual": true
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": null,
+  "data_feed": null,
+  "instruments": "forex CFDs (other instruments not verified)",
+  "account_models": [
+    {
+      "name": "2 Step Pro (CFD)",
+      "start_balance": "5000 to 200000 (six sizes)",
+      "profit_target": "6% in phase 1 and phase 2",
+      "drawdown": {
+        "type": "other",
+        "amount": "6% max loss limit",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Whether the loss limit is balance- or equity-based and whether it is static was not read: check the Trading Objectives page."
+      },
+      "daily_loss_limit": "3%",
+      "consistency_rule": null,
+      "min_trading_days": "none per phase (older accounts: 1 day)",
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Price not recorded: see the official page.",
+      "notes": " Legacy note: accounts bought before 2026-08-26 and existing Phase 1 accounts keep a 1-day minimum."
+    },
+    {
+      "name": "2-Step Standard (legacy page)",
+      "start_balance": null,
+      "profit_target": "8% phase 1, 5% phase 2",
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": null
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Snippets say 2-Step Lite is no longer offered; 1-Step, 1-Step Flex/Lite, Zero also exist but rules not read.",
+      "notes": " Legacy page: figures (10% max loss, 5% daily loss) came from a search excerpt and are not verified."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "80% or 100%, weekly or on demand with conditions (as summarised on the 2 Step Pro page)",
+    "payout_conditions": "On-demand cycle reportedly needs a best-day consistency limit (35% in one blog) and at least 7 profitable days of 0.5%; unverified",
+    "min_payout": null,
+    "payout_frequency": "weekly / bi-weekly / on demand depending on model",
+    "payout_cap_note": null,
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "Evaluation: no news restriction, but deliberately exploiting news spikes can close the account. Master accounts: profits from trades opened under 5 hours before a high-impact event and closed in the restricted window (5 or 10 minutes, sources differ) are deducted. Zero model bans news trading.",
+    "overnight_holding": "allowed in evaluation; Master accounts auto-close at weekend unless Swing add-on (2-Step Pro page); Zero: any weekend position terminates account; legacy page mentions a temporary Master weekend restriction from 2026-01-29, current status unverified",
+    "must_flat_before": null,
+    "bots_ea_policy": null,
+    "copy_trading_policy": null,
+    "scalping_limits": null,
+    "other_prohibited": []
+  },
+  "confidence": "low",
+  "missing": [
+    "1-Step, 1-Step Flex, Zero rules; sizes and prices",
+    "EA/bot and copy-trading policy",
+    "US eligibility",
+    "all fields from direct official pages: help.fundingpips.com and fundingpips.com/trading-objectives blocked automated fetch (403/429), so data is from search-result summaries of official domains",
+    "balance vs equity basis for daily and max loss",
+    "loss-limit definitions (balance vs equity, static vs trailing)",
+    "min payout and split per model (official page)",
+    "platforms, US eligibility, restricted countries"
+  ]
+}

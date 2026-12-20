@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.csv
+!skills/trading-workbench/references/*.csv
+propfirms_state_backup/

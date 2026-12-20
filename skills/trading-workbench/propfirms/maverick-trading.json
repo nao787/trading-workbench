@@ -1,0 +1,86 @@
+{
+  "name": "Maverick Trading",
+  "slug": "maverick-trading",
+  "market": [
+    "stocks",
+    "options"
+  ],
+  "website": "https://mavericktrading.com",
+  "sources": [
+    {
+      "url": "https://mavericktrading.com/",
+      "what": "homepage",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://mavericktrading.com/qualification-program",
+      "what": "qualification program",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://mavericktrading.com/frequently-asked-questions-how-maverick-trading-works",
+      "what": "FAQ",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "Interactive Brokers (broker partner)",
+    "other professional software, not named"
+  ],
+  "data_feed": "professional data feeds via partners (not named)",
+  "instruments": "Stocks and options (firm capital via sub-account of a trading LLC)",
+  "account_models": [
+    {
+      "name": "Qualification Program then firm-capital desk",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Numeric limits not published; risk managers can cut buying power or stop trading. Follow written risk guidelines and position sizing."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": 199,
+      "price_note": "USD per month desk fee, plus one-time enrollment fee and required risk capital contribution (amounts disclosed only in writing). Program: 300+ hours of training/tests, written plan, demo phase (typically 1-2 months), discretionary approval.",
+      "notes": "Not a challenge-style program: qualification (training, tests, written trading plan, demo review) then a discretionary firm-capital allocation. Pages state a 199 monthly membership fee, a one-time enrollment fee and a required risk capital contribution that vary by membership level (amounts not read). Profits are credited after each monthly options-expiration period and disbursed on the 1st of the next month; the FAQ's 80% split is an arithmetic example, not a quoted rate (see the Trader Advancement Tables in the written agreement). Increases in buying power are discretionary."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "65% to 90%; FAQ example uses 80%",
+    "payout_conditions": "Profits calculated per options period, credited the Saturday after options expiration, disbursed on the 1st of the following month; buying power increases discretionary.",
+    "min_payout": null,
+    "payout_frequency": "monthly",
+    "payout_cap_note": null,
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": null,
+    "overnight_holding": null,
+    "must_flat_before": null,
+    "bots_ea_policy": null,
+    "copy_trading_policy": null,
+    "scalping_limits": "No volume requirements; firm discourages high-frequency trading",
+    "other_prohibited": []
+  },
+  "confidence": "medium",
+  "missing": [
+    "US eligibility",
+    "actual profit split per advancement level",
+    "bot policy",
+    "drawdown/risk limits (in written agreement)",
+    "enrollment fee and risk capital amounts",
+    "numeric drawdown and daily loss limits",
+    "options strategy permissions",
+    "overnight policy",
+    "starting capital",
+    "terms-of-service and capital-sharing pages not read"
+  ]
+}

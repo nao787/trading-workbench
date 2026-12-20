@@ -1,0 +1,106 @@
+{
+  "name": "Vanquish Trader",
+  "slug": "vanquish-trader",
+  "market": [
+    "options"
+  ],
+  "website": "https://www.vanquishtrader.com",
+  "sources": [
+    {
+      "url": "https://www.vanquishtrader.com/stock-prop-firms",
+      "what": "firm article on its own site",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.vanquishtrader.com/en/articles/11585998-advanced-options-plan-evaluation-rules-overview",
+      "what": "Advanced Options evaluation rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.vanquishtrader.com/en/articles/10907997-advanced-options-pricing",
+      "what": "Advanced Options pricing",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.vanquishtrader.com/en/articles/10910750-payout-faqs",
+      "what": "payout FAQ",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "Vanquish Webtrader",
+    "Vanquish XT mobile app"
+  ],
+  "data_feed": null,
+  "instruments": "Equity and index options, simulated. Basic and Rapid plans: buy calls/puts and sell to close. Advanced: Level 4 (sell to open, verticals, iron condors, butterflies, straddles/strangles, covered calls, cash-secured puts); SPX, XSP, VIX single-leg only. No stock trading program.",
+  "account_models": [
+    {
+      "name": "Advanced Options Plan",
+      "start_balance": "10000 / 50000 / 75000 / 100000 / 150000",
+      "profit_target": "10% of starting equity, closed trades only",
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "5% of starting equity",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Page says the loss limit rises once a day after close; loss limit does not move on withdrawal."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": "best day < 30% of total profit",
+      "min_trading_days": 4,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "199 / 499 / 799 / 999 / 1499",
+      "price_note": "USD per month, billed monthly also in the performance stage; reset 99 / 249 / 399 / 499 / 749"
+    },
+    {
+      "name": "Basic Options, Rapid Express, Rapid Elite",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Not read."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": "Basic: best trade < 30% of profit; Rapid Elite: best day < 50%; Rapid Express: none",
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "plan collections exist in the help center but were not read"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "not stated in help-center payout FAQ; site banner mentions 100% split (unverified wording)",
+    "payout_conditions": "Close all positions, complete KYC on RiseWorks, meet plan consistency rule; Advanced needs 4 trading days since last payout; losses limit not reduced by withdrawal.",
+    "min_payout": 250,
+    "payout_frequency": "no fixed schedule",
+    "payout_cap_note": "no payout cap stated",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": null,
+    "overnight_holding": "forbidden",
+    "must_flat_before": "3:59 PM ET",
+    "bots_ea_policy": null,
+    "copy_trading_policy": "a Copy Trader help collection exists; policy not read",
+    "scalping_limits": null,
+    "other_prohibited": [
+      "exploitive practices such as shorting unavailable shares, exploiting bid-ask spreads, manipulating software"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "profit split",
+    "Basic/Rapid plan numbers",
+    "bot policy",
+    "US eligibility (only W-9/W-8BEN mentioned)",
+    "news policy",
+    "performance-account loss limits"
+  ]
+}

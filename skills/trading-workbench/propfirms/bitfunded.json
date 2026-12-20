@@ -1,0 +1,87 @@
+{
+  "name": "Bitfunded",
+  "slug": "bitfunded",
+  "market": [
+    "crypto"
+  ],
+  "website": "https://www.bitfunded.com",
+  "sources": [
+    {
+      "url": "https://bitfunded.gitbook.io/support/introduction/prohibited-trading-strategies",
+      "what": "prohibited strategies",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://bitfunded.gitbook.io/support/introduction/challenge-type.md",
+      "what": "challenge types and prices",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://bitfunded.gitbook.io/support/common-questions/how-to-withdraw.md",
+      "what": "withdrawals",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "Bitfunded web trading module and iOS PWA"
+  ],
+  "data_feed": null,
+  "instruments": "Crypto perpetual-style pairs plus a few others (XAU, XAG, TSLA named in holding limits). No options stated.",
+  "account_models": [
+    {
+      "name": "One Step / One Step Express / Two Steps / Instant Funding",
+      "start_balance": "2500 to 150000",
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Drawdown and targets not on pages read."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": "each stage needs at least 2 closed trades (3 for Instant), each open 10+ minutes",
+      "max_contracts": "max 5 open positions; exposure below 65% of margin (55% Instant)",
+      "time_limit_days": null,
+      "price": "e.g. 5K: 99 (1-step), 39 (Express), 79 (2-step); 100K: 999 / 399 / 799; Instant 2.5K 149, 5K 299",
+      "price_note": "USDT one-time"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": null,
+    "payout_conditions": "Trader Stage only; profit-sharing date default 30 days after first trade (2-60 day range); positions settled on that date; Instant Funding: 2nd+ payouts need 5% profit; KYC after 10000 cumulative profit.",
+    "min_payout": "none stated (Instant first payout none)",
+    "payout_frequency": "up to 2 payouts per 30 days per challenge",
+    "payout_cap_note": "violations at payout review cut the trader's withdrawable profit by 50%; 50% penalty if one pair is 60%+ of Instant profit",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": null,
+    "overnight_holding": "allowed",
+    "must_flat_before": "max hold: 10 days major crypto, 7 days other crypto, 5 days XAU/XAG/TSLA",
+    "bots_ea_policy": null,
+    "copy_trading_policy": "coordinated trading across accounts prohibited",
+    "scalping_limits": null,
+    "other_prohibited": [
+      "all-in risk concentration",
+      "hedging across accounts",
+      "multiple accounts or sharing access",
+      "exploiting pricing/execution inefficiencies",
+      "trading without reasonable SL/TP"
+    ]
+  },
+  "confidence": "low",
+  "missing": [
+    "profit targets",
+    "drawdown and daily loss",
+    "profit split (payout review text implies 80%, not stated plainly)",
+    "leverage",
+    "bot policy",
+    "US eligibility",
+    "restricted trading practices page and trader-stage pages not read",
+    "regulatory status disputed by third parties"
+  ]
+}

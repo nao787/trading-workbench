@@ -1,0 +1,125 @@
+{
+  "name": "Kraken Prop (and Kraken Funded)",
+  "slug": "kraken-prop",
+  "market": [
+    "crypto"
+  ],
+  "website": "https://kraken.com/prop",
+  "sources": [
+    {
+      "url": "https://kraken.com/prop",
+      "what": "Kraken Prop overview (Starter/Intermediate/Advanced)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.kraken.com/articles/prop-lite002",
+      "what": "Lite002 plan rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.kraken.com/articles/funded",
+      "what": "Kraken Funded (mobile app) rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://support.kraken.com/articles/kraken-funded-vs-kraken-prop",
+      "what": "comparison table",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "Kraken Pro (web and mobile, Prop area)",
+    "Kraken App Funded tab (mobile only)"
+  ],
+  "data_feed": null,
+  "instruments": "Prop: 60+ crypto pairs; Lite002 also perpetuals on indices (XYZ100, SP500), gold, silver, oil, gas, copper. Funded: 50+ crypto plus selected stocks (region dependent). No options stated.",
+  "account_models": [
+    {
+      "name": "Prop Starter / Intermediate / Advanced",
+      "start_balance": "5000 to 200000",
+      "profit_target": "Starter 10%, Intermediate 12%, Advanced 9%",
+      "drawdown": {
+        "type": "static",
+        "amount": "Starter 6%, Intermediate 5%, Advanced 3% of starting balance",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Max daily loss 3%, recalculated 00:30 UTC. Leverage up to 5x."
+      },
+      "daily_loss_limit": "3%",
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "e.g. 10K wallet 40 / 65 / 85; 200K wallet 660 (Advanced) / 1090 (Intermediate)",
+      "price_note": "USD one-time; $200K only on Advanced and Intermediate; page states no consistency rule or time limit"
+    },
+    {
+      "name": "Prop Lite002 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 1500,
+        "includes_unrealized": true,
+        "locks_at": "floor never drops below 48500 (starting floor)",
+        "notes": "Floor updates once daily at 00:30 UTC; equity monitored continuously; breach ends account, no reset."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": 99,
+      "price_note": "USD one-time, 20 extra for 90/10 split; capped at 500 evaluations; 4 bps per side on crypto, indices/commodities lower"
+    },
+    {
+      "name": "Kraken Funded (mobile) 1K / 10K / 25K / 100K",
+      "start_balance": "1000 to 100000",
+      "profit_target": "12% of starting balance",
+      "drawdown": {
+        "type": "static",
+        "amount": "3% below starting balance",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Leverage up to 10x per asset in the app; the comparison table says none, so conflicting."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "20 / 90 / 250 / 1000",
+      "price_note": "USD one-time, upfront, non-refundable"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "80% default; 90% optional at purchase on Prop; Funded product 80%",
+    "payout_conditions": "Funded account, no open positions; Lite002 min payout 50 after split; Funded: crypto and stock holdings must be sold first.",
+    "min_payout": "50 on Lite002; not stated elsewhere",
+    "payout_frequency": "on demand, usually within 24 hours",
+    "payout_cap_note": "combined allocation cap 200000 per customer across plans",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": null,
+    "overnight_holding": "allowed",
+    "must_flat_before": null,
+    "bots_ea_policy": "No API trading; all orders must be placed manually in the Kraken interface.",
+    "copy_trading_policy": null,
+    "scalping_limits": null,
+    "other_prohibited": [
+      "Funded: no opposing positions on the same asset at once",
+      "Funded: no changing multiplier on an open trade"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "US eligibility (region availability shown in-app only)",
+    "news policy",
+    "copy trading policy",
+    "Prop Starter/Intermediate/Advanced detailed pages",
+    "options not offered (not stated)"
+  ]
+}

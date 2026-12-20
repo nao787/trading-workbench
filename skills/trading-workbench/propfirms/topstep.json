@@ -1,0 +1,225 @@
+{
+  "name": "Topstep",
+  "slug": "topstep",
+  "market": [
+    "futures"
+  ],
+  "website": "https://www.topstep.com",
+  "sources": [
+    {
+      "url": "https://help.topstep.com/en/articles/8284197-trading-combine-parameters",
+      "what": "Trading Combine parameters",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/8284204-what-is-the-maximum-loss-limit",
+      "what": "Maximum Loss Limit",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/8284215-express-funded-account-parameters",
+      "what": "Express Funded Account parameters",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/10657969-live-funded-account-parameters",
+      "what": "Live Funded Account parameters",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/8284208-consistency-at-topstep",
+      "what": "Consistency",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/8284233-topstep-payout-policy",
+      "what": "Payout policy",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/10490293-daily-loss-limit-in-the-trading-combine-and-express-funded-account",
+      "what": "Daily Loss Limit",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/8284206-when-and-what-products-can-i-trade",
+      "what": "Hours, flat time, products",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/10296582-prohibited-conduct",
+      "what": "Prohibited conduct",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/10305426-prohibited-trading-strategies-at-topstep",
+      "what": "Prohibited strategies",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.topstep.com/en/articles/8284116-am-i-eligible-to-trade-with-topstep",
+      "what": "Eligibility / restricted countries",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "TopstepX"
+  ],
+  "data_feed": null,
+  "instruments": "CME-group futures (equity index, FX, metals, energy, ags, rates); no forex. Some micros carry extra restrictions under Prohibited Conduct.",
+  "account_models": [
+    {
+      "name": "Trading Combine 50K (trailing MLL)",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "MLL stops trailing at the initial starting balance",
+        "notes": "MLL level only moves up at end-of-day balance, but it is monitored in real time on realized plus unrealized P&L; an open losing position can liquidate the account intraday. A static-MLL variant exists only where account parameters specify it (50K: 2000)."
+      },
+      "daily_loss_limit": "Optional, chosen at checkout, fixed: 1000. Soft breach: flattens and locks trading until next session, not a rule violation.",
+      "consistency_rule": "Combine: best day <= 55% of profit target; exceeding it raises the target to best day / 0.55 (no fail).",
+      "min_trading_days": 2,
+      "max_contracts": "5 minis / 50 micros",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Not shown on help center; see Topstep pricing page."
+    },
+    {
+      "name": "Trading Combine 100K (trailing MLL)",
+      "start_balance": 100000,
+      "profit_target": 6000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 3000,
+        "includes_unrealized": true,
+        "locks_at": "initial starting balance",
+        "notes": "Static-MLL variant 4000 where specified."
+      },
+      "daily_loss_limit": "Optional: 2000",
+      "consistency_rule": "best day <= 55% of profit target",
+      "min_trading_days": 2,
+      "max_contracts": "10 minis / 100 micros",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    },
+    {
+      "name": "Trading Combine 150K (trailing MLL)",
+      "start_balance": 150000,
+      "profit_target": 9000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 4500,
+        "includes_unrealized": true,
+        "locks_at": "initial starting balance",
+        "notes": "Static-MLL variant 6000 where specified."
+      },
+      "daily_loss_limit": "Optional: 3000",
+      "consistency_rule": "best day <= 55% of profit target",
+      "min_trading_days": 2,
+      "max_contracts": "15 minis / 150 micros",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    },
+    {
+      "name": "Express Funded Account (Standard path)",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "MLL rule applies; amount not given on the XFA page (Combine sizes 2000/3000/4500). After each payout the MLL resets to 0 permanently. Breach closes account at end of day; Back2Funded allows up to 2 reactivations."
+      },
+      "daily_loss_limit": "Optional (set at checkout/activation)",
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": "Scaling Plan based on account balance (tiers not read)",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "One-time activation fee per XFA unless a No Activation Fee Combine was bought; no monthly fee. Amounts on Topstep pricing page."
+    },
+    {
+      "name": "Express Funded Account (Consistency path)",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Same MLL mechanics as Standard path."
+      },
+      "daily_loss_limit": "Optional",
+      "consistency_rule": "largest day <= 40% of total net profit in cycle; resets after each payout",
+      "min_trading_days": 3,
+      "max_contracts": "Scaling Plan",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Path is chosen at activation and cannot be changed."
+    },
+    {
+      "name": "Live Funded Account (LFA)",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "No MLL on the page; account may be liquidated if balance < 1000 (remainder paid out). 20% of balance tradable at start (min 10000, or 5000 for 25K), 80% held in Reserve and unlocked in 25% steps at profit targets (e.g. 3000 for 50K)."
+      },
+      "daily_loss_limit": "Automatic: 25K 1000, 50K 2000, 100K 3000, 150K 4500, 250K 5000; reduced when tradable balance is low",
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": "5 when tradable balance <= 10000 (25K-100K), 3 when <= 5000; 10/5/3 for 150K/250K at 15000/10000/5000; base size not stated",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Sizes 25K to 250K. Only one LFA active at a time."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "90/10 (accounts on the new dashboard before 2026-01-12 get 100% of first 10000 lifetime profit)",
+    "payout_conditions": "XFA Standard: 5 winning days of >= 150 net P&L, positive net profit since last payout (first payout exempt). XFA Consistency: 3 trading days and largest day <= 40% of net profit. LFA: 5 winning days of >= 150 per cycle; after 30 winning days daily payouts of unlocked balance become possible. Request-day does not count toward next cycle. MLL resets to 0 after each payout.",
+    "min_payout": 125,
+    "payout_frequency": "On request Sun 5pm CT to Fri 5pm CT; per-cycle on winning-day counts",
+    "payout_cap_note": "Per request max 50% of balance and XFA cap: Standard 50K 2000 / 100K 3000 / 150K 5000; Consistency 3000 / 4000 / 6000. LFA: 50% of balance, no dollar cap. A limited-time offer doubles caps for Combines bought with a DLL.",
+    "lifetime_payout_limit_note": "No lifetime cap stated on the payout page. Up to 5 active XFAs; inactive >30 days may be closed."
+  },
+  "trading_rules": {
+    "news_trading": "restricted",
+    "overnight_holding": "forbidden",
+    "must_flat_before": "3:10 PM CT (4:10 PM ET) every weekday; risk managers start flattening ~3:08 PM CT",
+    "bots_ea_policy": "Not banned by name. Software, AI or ultra-high-speed systems that give an unfair advantage are prohibited. API Gateway exists for Combine/XFA but not for the Live Funded Account, so automation is not possible on LFA.",
+    "copy_trading_policy": "Not named as a standalone rule; coordinated trading with unconnected accounts or third parties and cross-account hedging are prohibited, trading on behalf of others prohibited.",
+    "scalping_limits": "No explicit limit; SIM-fill exploitation (tight brackets, rapid queue-position trades, auto-breakeven abuse) is prohibited.",
+    "other_prohibited": [
+      "full-size position directly into a scheduled major news event",
+      "account stacking",
+      "cross-account hedging",
+      "VPN/proxy/TOR",
+      "external or slow data feed",
+      "spoofing",
+      "orders outside best bid/offer",
+      "holding within 2% of a price limit",
+      "exploiting platform bugs",
+      "excessive Combine/Reset purchases"
+    ]
+  },
+  "confidence": "high",
+  "missing": [
+    "prices",
+    "XFA scaling plan tiers and XFA MLL amounts (page lacks them)",
+    "exact news-event list/time window",
+    "explicit bot/API policy article",
+    "explicit copy-trading policy",
+    "platform/data feed list"
+  ]
+}

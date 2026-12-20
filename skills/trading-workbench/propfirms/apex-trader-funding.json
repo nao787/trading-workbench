@@ -1,0 +1,116 @@
+{
+  "name": "Apex Trader Funding",
+  "slug": "apex-trader-funding",
+  "market": [
+    "futures"
+  ],
+  "website": "https://apextraderfunding.com",
+  "sources": [
+    {
+      "url": "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-evaluations/",
+      "what": "EOD evaluation rules and parameter table",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://apextraderfunding.com/help-center/evaluation-accounts-ea/intraday-trailing-drawdown-evaluations/",
+      "what": "intraday trailing evaluation rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://apextraderfunding.com/help-center/eod-trailing-drawdown-accounts/eod-payouts/",
+      "what": "EOD performance account payouts",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://apextraderfunding.com/help-center/intraday-trailing-drawdown-accounts/intraday-trailing-drawdown-payouts/",
+      "what": "intraday performance account payouts",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://apextraderfunding.com/help-center/getting-started/prohibited-activities/",
+      "what": "prohibited activities (automation, copying, holding past close)",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": null,
+  "data_feed": null,
+  "instruments": "futures (contract limits per plan)",
+  "account_models": [
+    {
+      "name": "EOD Evaluation 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": false,
+        "locks_at": null,
+        "notes": "Threshold is calculated once per day at market close from the end-of-day balance and enforced in the next session; touching it during a session fails the account."
+      },
+      "daily_loss_limit": 1000,
+      "consistency_rule": null,
+      "min_trading_days": 0,
+      "max_contracts": 6,
+      "time_limit_days": 30,
+      "price": null,
+      "price_note": "Price not recorded: see the official page.",
+      "notes": "Other sizes (target / max drawdown / daily loss / contracts): 25K 1500/1000/500/4; 100K 6000/3000/1500/8; 150K 9000/4000/2000/12. Fixed position size during evaluation; 7 days to activate the performance account after passing."
+    },
+    {
+      "name": "Intraday Trailing Evaluation 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-intraday",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": null,
+        "notes": "Follows the peak balance in real time including unrealized gains, never moves down; touching it liquidates positions and fails the account."
+      },
+      "daily_loss_limit": "none",
+      "consistency_rule": null,
+      "min_trading_days": 0,
+      "max_contracts": 6,
+      "time_limit_days": 30,
+      "price": null,
+      "price_note": "Price not recorded: see the official page.",
+      "notes": "Other sizes (target / max drawdown / contracts): 25K 1500/1000/4; 100K 6000/3000/8; 150K 9000/4000/12."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "Payout pages state a 100% split on approved payouts; whether other conditions apply was not read (check the user agreement).",
+    "payout_conditions": "Performance account: at least 5 qualifying trading days (net profit per day at least a size-dependent minimum, e.g. 50K: 250 EOD / 200 intraday), 50% consistency (no single profitable day may be 50% or more of profit since the last approved payout), a safety net of drawdown limit plus 100 must be kept for the account's lifetime, minimum payout 500.",
+    "min_payout": 500,
+    "payout_frequency": "up to weekly",
+    "payout_cap_note": "Per-request caps rise by payout number (EOD 50K: 1500, 1500, 2000, 2500, 2500, 3000).",
+    "lifetime_payout_limit_note": "Maximum 6 payouts per performance account, then the account is closed (a new one needs another qualified evaluation)."
+  },
+  "trading_rules": {
+    "news_trading": "restricted",
+    "overnight_holding": "forbidden",
+    "must_flat_before": "market close (exact time not stated on the pages read)",
+    "bots_ea_policy": "Prohibited Activities page says: no automation or algorithm usage allowed (rewards are meant for human traders); high-frequency trading and exploiting the simulation are also prohibited. See the user agreement for details.",
+    "copy_trading_policy": "Sharing accounts, devices or IPs and trade copying with other traders is forbidden; copying between one's own accounts is not addressed on the pages read.",
+    "scalping_limits": null,
+    "other_prohibited": [
+      "trading without stop losses/risk management",
+      "tiny targets with disproportionately large stops",
+      "using the full trailing threshold as stop",
+      "hedging / holding long and short on same or correlated instrument",
+      "non-directional bracket trading on news",
+      "stockpiling evaluation accounts to blow them up",
+      "VPN/proxy to hide identity or location"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "prices",
+    "US client eligibility",
+    "platforms and data feed",
+    "performance-account scaling rules",
+    "exact flat-by time",
+    "rules for other account types (e.g. static/other plans) not read"
+  ]
+}

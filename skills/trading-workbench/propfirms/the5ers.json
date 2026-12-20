@@ -1,0 +1,147 @@
+{
+  "name": "The5ers",
+  "slug": "the5ers",
+  "market": [
+    "forex-cfd",
+    "futures"
+  ],
+  "website": "https://the5ers.com",
+  "sources": [
+    {
+      "url": "https://the5ers.com/challenge-programs-bootcamp-high-stakes-hyper-growth-explained/",
+      "what": "program comparison (marketing-style article, has one internal discrepancy)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://the5ers.com/faqs/how-does-the-hyper-growth-program-work/",
+      "what": "Hyper Growth FAQ",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://the5ers.com/faqs/what-is-drawdown-and-how-is-it-calculated/",
+      "what": "drawdown FAQ",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://the5ers.com/faqs/what-is-the-maximum-loss-and-the-maximum-daily-loss-in-the-high-stakes-program/",
+      "what": "High Stakes loss limits FAQ",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://the5ers.com/faqs/which-trading-platform-do-you-use/",
+      "what": "platforms by region",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://www.the5ers.com/faqs/prohibited-trading-practices/",
+      "what": "prohibited practices, restricted countries",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://the5ers.com/faqs/can-i-use-an-ea-expert-advisor-can-i-set-a-stealth-mode-stop-loss/",
+      "what": "EA FAQ (search snippet only)",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "MetaTrader 5 (non-US)",
+    "cTrader (non-US, extra fee)",
+    "TradingView (US clients, web terminal)"
+  ],
+  "data_feed": null,
+  "instruments": "FX, metals, indices CFDs; separate Futures program exists (not covered)",
+  "account_models": [
+    {
+      "name": "Hyper Growth (1-step)",
+      "start_balance": 10000,
+      "profit_target": "10% (no minimum days or trades for level 1); each later level doubles the account",
+      "drawdown": {
+        "type": "static",
+        "amount": "6% stop-out below initial balance, equity-based; profits kept in account raise the allowed drawdown, payouts lower it",
+        "includes_unrealized": true,
+        "locks_at": null,
+        "notes": "Page example: 10K account closes below 9,400; after balance 10,300 allowed drawdown becomes 900. Not strictly static; treat as equity stop-out that grows with retained profit."
+      },
+      "daily_loss_limit": "3% daily pause: disables the account for the rest of the day, trading resumes 00:00 MT5 server time; does not terminate",
+      "consistency_rule": null,
+      "min_trading_days": 0,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Fee amounts not on pages read; Hyper Growth fee non-refundable. Evaluation capital capped at USD 40,000 combined per trader. Leverage 1:30."
+    },
+    {
+      "name": "High Stakes (2-step)",
+      "start_balance": 5000,
+      "profit_target": "Step 1: 8% (comparison table) or 10% (text of same article); Step 2: 5%",
+      "drawdown": {
+        "type": "static",
+        "amount": "10% overall max loss from initial balance (FAQ says 8-10% depending on plan); equity-based",
+        "includes_unrealized": true,
+        "locks_at": null,
+        "notes": "Termination on reaching either limit."
+      },
+      "daily_loss_limit": "3-5% depending on plan (program table: 5%), of the higher of starting daily equity or balance, resets MT5 server time; breach terminates account",
+      "consistency_rule": null,
+      "min_trading_days": "3 profitable days per step (a profitable day = closed gains of at least 0.5% of initial balance)",
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Leverage 1:100 forex. Inactive 30 consecutive days = expiry."
+    },
+    {
+      "name": "Bootcamp (3-step)",
+      "start_balance": 10000,
+      "profit_target": "6% per evaluation step",
+      "drawdown": {
+        "type": "static",
+        "amount": "5% per step (4% when funded), equity stop-out",
+        "includes_unrealized": true,
+        "locks_at": null,
+        "notes": "Stop-loss mandatory on every position."
+      },
+      "daily_loss_limit": "3% pause, funded stage only",
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Leverage 1:30. Pro Growth (1-step, 10% target, 6% max loss, 3% daily loss terminating, 3 profitable days) and Instant Funding (6% static max loss) also exist per same article."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "Hyper Growth 50% start, up to 100% with scaling; Bootcamp 50% rising to 75% then up to 100%; High Stakes 80%; Pro Growth 75% start (per comparison article)",
+    "payout_conditions": "First payout 14 days after receiving a funded (Pro) account, then every 2 weeks; cycle restarts when a new account is scaled; bonuses on level completion",
+    "min_payout": "USD 150 (per comparison article)",
+    "payout_frequency": "bi-weekly",
+    "payout_cap_note": null,
+    "lifetime_payout_limit_note": "Scaling up to USD 4M (Hyper Growth/Bootcamp) or USD 500K (High Stakes/Pro Growth)"
+  },
+  "trading_rules": {
+    "news_trading": "Hyper Growth/Bootcamp: allowed except bracket strategies around high-impact news. High Stakes: order execution restricted within 2 min before/after high-impact news per comparison article (conflicting wording on program page).",
+    "overnight_holding": "allowed",
+    "must_flat_before": null,
+    "bots_ea_policy": "EAs allowed if you own the source code; no signal copying, tick scalping, latency/reverse/hedge arbitrage, HFT, emulators, rollover scalping; stealth stop-loss not allowed; third-party EAs with the same trades held by others prohibited",
+    "copy_trading_policy": "External/coordinated copy trading prohibited; internal copying between own accounts allowed in High Stakes, not in Bootcamp; copying across accounts stops being permitted once total managed capital reaches USD 500K",
+    "scalping_limits": "tick scalping and rollover scalping prohibited",
+    "other_prohibited": [
+      "arbitrage incl. hedge/reverse arbitrage",
+      "news bracketing",
+      "one-directional bulk trading, excessive leverage, gambling-style bets",
+      "account sharing, pass-your-challenge services",
+      "splitting trades across days to inflate profitable-day counts"
+    ]
+  },
+  "us_note": "US not on restricted-country list on prohibited-practices page; platform FAQ says US clients can use TradingView only (cTrader not for new US accounts). A profile-page snippet lists US as excluded, so verify.",
+  "confidence": "medium",
+  "missing": [
+    "account sizes and prices",
+    "High Stakes step 1 target conflict (8% vs 10%)",
+    "Hyper Growth profit split percent and drawdown details beyond 6% (FAQ says split not stated; comparison article gives 50%)",
+    "Pro Growth and Instant Funding rules in detail",
+    "restricted-country list and EA FAQ via snippets only",
+    "Futures program rules"
+  ]
+}

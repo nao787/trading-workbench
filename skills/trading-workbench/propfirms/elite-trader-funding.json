@@ -1,0 +1,180 @@
+{
+  "name": "Elite Trader Funding",
+  "slug": "elite-trader-funding",
+  "market": [
+    "futures"
+  ],
+  "website": "https://elitetraderfunding.com",
+  "sources": [
+    {
+      "url": "https://elitetraderfunding.app/help/elite-faq",
+      "what": "help index (help.elitetraderfunding.com redirects here)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://elitetraderfunding.app/help/how-the-1-step-plan-works",
+      "what": "1-Step plan",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://elitetraderfunding.app/help/how-the-end-of-day-plan-works",
+      "what": "EOD plan",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://elitetraderfunding.app/help/how-the-static-account-plan-works",
+      "what": "Static plan",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://elitetraderfunding.app/help/how-the-revamped-fast-track-plan-works",
+      "what": "Fast Track",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://elitetraderfunding.app/help/how-the-revamped-diamond-hands-plan-works",
+      "what": "Diamond Hands",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://elitetraderfunding.app/help/trader-policies",
+      "what": "trader policies (first 100k of 136k chars read)",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [],
+  "data_feed": null,
+  "instruments": "CME futures, minis and micros (1 mini = 10 micros), most liquid contract required",
+  "account_models": [
+    {
+      "name": "1-Step (50K/100K/150K)",
+      "start_balance": 50000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-intraday",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "after realized profit of max DD + 100 (2100 on 50K), floor becomes start balance + 100 static",
+        "notes": "Elite stage drawdown trails highest unrealized profit; 2000 is the page example for 50K"
+      },
+      "daily_loss_limit": "applies 'if applicable', removed after safety net",
+      "consistency_rule": null,
+      "min_trading_days": 5,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "not on help pages; renews every 30 days; unlimited resets for a fee"
+    },
+    {
+      "name": "End of Day (50K/100K)",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": false,
+        "locks_at": "after realized profit of max DD + 100",
+        "notes": "100K: target 6000, DD 3500, DLL 2200"
+      },
+      "daily_loss_limit": "1100 (100K: 2200), removed after safety net",
+      "consistency_rule": null,
+      "min_trading_days": 5,
+      "max_contracts": "8 minis / 80 micros (100K 14/140)",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "not listed; 30-day renewal"
+    },
+    {
+      "name": "Static (10K/25K/50K)",
+      "start_balance": 50000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "static",
+        "amount": 2000,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "implied from safety-net values: 10K 500, 25K 1000, 50K 2000"
+      },
+      "daily_loss_limit": "if applicable, removed after safety net",
+      "consistency_rule": null,
+      "min_trading_days": 5,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    },
+    {
+      "name": "Fast Track 10K (EOD or Static)",
+      "start_balance": 10000,
+      "profit_target": 2000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 500,
+        "includes_unrealized": false,
+        "locks_at": "max DD + 100 profit, then floor start + 100",
+        "notes": "Static variant has a non-trailing floor"
+      },
+      "daily_loss_limit": "none",
+      "consistency_rule": "best day max 40% of total profit",
+      "min_trading_days": 3,
+      "max_contracts": "1 mini or 10 micros",
+      "time_limit_days": 10,
+      "price": null,
+      "price_note": "activation free first month then 87 USD/month; no resets"
+    },
+    {
+      "name": "Direct To Funded and Diamond Hands",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Diamond Hands: evaluation 5 min days; DTF page returned 404"
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "up to 100% of simulation profits, subject to reward caps (ranges set per cycle)",
+    "payout_conditions": "Reward cycles: 8 active trade days for cycle 1, 10 for later cycles; an active trade day needs 250 USD realized profit and 30% of best day for evaluations bought on or after 2026-10-02 (earlier: 200 and 23%). Reward amount range per cycle (e.g. 50K 1-Step cycle 1: 250-1000). Elite stage: at least 1 trade per week; after 20% profit, losing over 35% of total profit can remove account. Trades under 10 seconds do not count.",
+    "min_payout": "100 (250 on 1-Step accounts bought on/after 2026-07-28)",
+    "payout_frequency": "Elite Sim rewards processed Mondays and Wednesdays; Live Elite daily",
+    "payout_cap_note": "25000 per trader per sim round",
+    "lifetime_payout_limit_note": "150000 lifetime across all sim-funded rewards; up to 20 active Elite accounts, max 5 DTF"
+  },
+  "trading_rules": {
+    "news_trading": null,
+    "overnight_holding": "forbidden",
+    "must_flat_before": "1 minute before the instrument's market close",
+    "bots_ea_policy": "bots, AI, automated systems and trade copiers prohibited unless expressly authorized in writing; approved list on trade-copier page",
+    "copy_trading_policy": "only an ETF-approved copier, only between your own ETF accounts; copying other people or external accounts not allowed",
+    "scalping_limits": "10-second minimum hold per contract (FIFO); abusive HFT prohibited",
+    "other_prohibited": [
+      "hedging incl. opposite positions at other firms",
+      "VPN/TOR/VPS/proxy used to hide identity or location",
+      "non-public information",
+      "must trade the most current high-volume contract"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "prices",
+    "1-Step/Static profit targets",
+    "DTF and Legacy plan details",
+    "news rules (none found in visible text)",
+    "US client acceptance",
+    "platforms and data feed",
+    "last 36k chars of trader policies",
+    "contract limits article"
+  ]
+}

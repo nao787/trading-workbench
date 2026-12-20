@@ -1,0 +1,32 @@
+name: watch-propfirms
+# Weekly: fetch the official rule pages listed in propfirms/*.json, compare with the committed baseline
+# (propfirms/_state.json) and open an issue when a page changed or a record is stale.
+# It never edits data and never updates the baseline: a maintainer re-reads the pages, edits the JSON,
+# then runs `python skills/trading-workbench/scripts/check_updates.py --update-state` and commits.
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: read
+  issues: write
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check rule pages
+        run: python skills/trading-workbench/scripts/check_updates.py | tee report.txt
+      - name: Open issue if something changed or is stale
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if grep -qE "^(CHANGED|STALE)" report.txt; then
+            { echo "Automated weekly check found changed or stale prop-firm rule pages."; echo; echo '```'; grep -E "^(CHANGED|STALE|NEW|ROBOTS|MANUAL)" report.txt; echo '```'; echo; echo "Re-read each changed page on the firm's official site, update the JSON (sources, last_checked), run build_prop_table.py and lint_propfirms.py, then check_updates.py --update-state."; echo "UNREACHABLE pages (403/JS) are expected for some firms and are not listed here."; } > body.md
+            if [ -n "$(gh issue list --state open --search 'Prop-firm rules: changes detected in:title' --json number --jq '.[0].number')" ]; then echo "An open issue already exists, not creating another."; else
+            gh issue create --title "Prop-firm rules: changes detected $(date +%F)" --body-file body.md
+            fi
+          fi

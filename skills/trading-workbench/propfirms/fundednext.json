@@ -1,0 +1,163 @@
+{
+  "name": "FundedNext",
+  "slug": "fundednext",
+  "market": [
+    "forex-cfd"
+  ],
+  "website": "https://fundednext.com",
+  "sources": [
+    {
+      "url": "https://help.fundednext.com/en/articles/17252927-stellar-1-step-account",
+      "what": "Stellar 1-Step rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge",
+      "what": "Stellar 2-Step rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/17253243-stellar-instant-account",
+      "what": "Stellar Instant rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies",
+      "what": "prohibited strategies",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/8019805-what-is-the-copy-trading-rule-at-fundednext",
+      "what": "copy trading rule",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/10701447-is-news-trading-allowed-at-fundednext",
+      "what": "news trading",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/11982358-does-fundednext-allow-holding-trades-over-the-night-weekend",
+      "what": "overnight/weekend",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/8019808-which-platforms-can-i-use-for-trading-at-fundednext",
+      "what": "platforms",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/8020080-are-any-countries-restricted-on-fundednext-cfds",
+      "what": "restricted countries, US",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.fundednext.com/en/articles/8020084-how-can-i-withdraw-my-profits",
+      "what": "withdrawals",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "MetaTrader 4",
+    "MetaTrader 5",
+    "cTrader",
+    "Match-Trader"
+  ],
+  "data_feed": null,
+  "instruments": "CFDs (forex, metals, indices, crypto, stocks CFDs per help center)",
+  "account_models": [
+    {
+      "name": "Stellar 1-Step",
+      "start_balance": 50000,
+      "profit_target": "10% of initial balance, no time limit",
+      "drawdown": {
+        "type": "static",
+        "amount": "6% max loss; balance or equity must not drop below 94% of initial",
+        "includes_unrealized": true,
+        "locks_at": null,
+        "notes": null
+      },
+      "daily_loss_limit": "3% of initial balance per day",
+      "consistency_rule": null,
+      "min_trading_days": 2,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": 329.99,
+      "price_note": "USD for 50K, approx.; sizes 6K-200K scale (6K 65.99 up to 200K 1099.99). Funded account: 3% max risk at any time incl. floating loss. Quick Strike (trades closed within 30s) must stay under 30% of profit."
+    },
+    {
+      "name": "Stellar 2-Step",
+      "start_balance": 50000,
+      "profit_target": "8% phase 1, 5% phase 2, no time limit",
+      "drawdown": {
+        "type": "static",
+        "amount": "10% max loss; balance or equity must stay at or above 90% of initial",
+        "includes_unrealized": true,
+        "locks_at": null,
+        "notes": null
+      },
+      "daily_loss_limit": "5% of initial balance per day",
+      "consistency_rule": null,
+      "min_trading_days": 5,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": 299.99,
+      "price_note": "USD for 50K, approx.; 6K 59.99 up to 200K 999.99. Funded account: 5% daily / 10% max, 3% max risk, no min days. 5 min trading days per phase."
+    },
+    {
+      "name": "Stellar Instant",
+      "start_balance": 10000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "6% trailing max loss from initial balance, rises with profit, capped at starting balance, never moves down",
+        "includes_unrealized": null,
+        "locks_at": "starting balance",
+        "notes": "EOD vs intraday not stated; balance-based per page wording."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": 299.99,
+      "price_note": "USD for 10K, approx.; sizes 2K (59.99), 5K (149.99), 10K, 20K (599.99); max 20,000 total allocation. MT5-exclusive per country article, so not available to US clients."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "1-Step: 80% (90% after scale-up, 95% with lifetime add-on; accounts bought/reset before 2026-01-12 had 90% base). 2-Step: 80% on 21-day cycle, 60% for 3-profitable-day option, 90% on-demand; 90% after scale-up. Instant: 70% tiers 1-2, 80% tier 3+.",
+    "payout_conditions": "1-Step: request at end of each 5-business-day cycle if account in profit. 2-Step: 21-day first cycle then 14-day cycles; 3 Profitable Day option needs 3 profitable days of at least 1% each; On-Demand needs 2% growth and best day <= 40% of profit. Instant: on-demand at 5% growth (EOD check) or bi-weekly at 1-5% growth. KYC required; payouts processed within 24h of approval; refundable fee paid with 3rd withdrawal (purchases from 2026-01-12).",
+    "min_payout": null,
+    "payout_frequency": "5 business days (1-Step); 21 then 14 days (2-Step); varies (Instant)",
+    "payout_cap_note": null,
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "allowed; on funded Stellar accounts and Instant, profit from trades opened/closed within 5 min of high-impact news on correlated pairs counts only 40% (losses in full); challenge phases not subject",
+    "overnight_holding": "allowed",
+    "must_flat_before": null,
+    "bots_ea_policy": "EAs allowed on Stellar accounts below 50K if settings match account parameters; not permitted on 50K and above (manual only). Instant allows EAs if customized to your strategy. HFT/hyperactivity (200+ trades or 2,000+ server messages per day) prohibited; third-party services trading for you prohibited.",
+    "copy_trading_policy": "Copying between your own FundedNext Challenge accounts allowed (one owner, total within 300K, VPS-based copier OK); any copying involving a funded FundedNext Account or between different people prohibited; cloud copy tools prohibited. Account merging up to 300K as alternative.",
+    "scalping_limits": "Quick Strike: trades closed within 30 seconds must stay under 30% of cycle profit; tick scalping prohibited",
+    "other_prohibited": [
+      "gambling behavior, overleveraging, trading without stop-loss",
+      "hedging across accounts, group hedging",
+      "arbitrage, grid trading, latency trading, one-sided betting",
+      "account rolling, exploiting demo server errors",
+      "trading during 00:00-02:00 server time settlement window if profits significant",
+      "account/device sharing, account management services",
+      "US IP on MetaQuotes server (warning, then termination)"
+    ]
+  },
+  "us_note": "US not on restricted list. US clients limited to Match-Trader; MetaQuotes (MT4/MT5) not available to US, so no Stellar Instant, free trials; US traders not eligible for the 15% challenge reward / Scale-Up.",
+  "confidence": "high",
+  "missing": [
+    "leverage per instrument (not stated in rules pages; one marketing FAQ mentions up to 1:100 on Stellar)",
+    "minimum payout amount (separate article not read)",
+    "Stellar Lite and Express rules not read",
+    "consistency rule: none stated for Stellar 1-Step/2-Step funded accounts",
+    "daily loss definition (balance vs equity) not spelled out on rules pages; separate daily-loss calculation article not read"
+  ]
+}

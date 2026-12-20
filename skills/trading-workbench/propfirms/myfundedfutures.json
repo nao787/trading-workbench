@@ -1,0 +1,213 @@
+{
+  "name": "MyFundedFutures",
+  "slug": "myfundedfutures",
+  "market": [
+    "futures"
+  ],
+  "website": "https://myfundedfutures.com",
+  "sources": [
+    {
+      "url": "https://myfundedfutures.com/plans/rapid",
+      "what": "Rapid plan page (internally inconsistent)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://myfundedfutures.com/plans/builder",
+      "what": "Builder plan page",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://myfundedfutures.com/plans/pro",
+      "what": "Pro plan page",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/11994562-consistency-rule-at-my-fundedfutures",
+      "what": "Consistency rule",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts",
+      "what": "Payout policy overview",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/13134709-rapid-plan-50k-a-comprehensive-look",
+      "what": "Rapid 50K intraday",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/16158363-rapid-eod-50k-a-comprehensive-look",
+      "what": "Rapid EOD 50K",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy",
+      "what": "News trading policy",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices",
+      "what": "Fair play / prohibited practices",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/10771500-copy-trading-at-myfundedfutures",
+      "what": "Copy trading",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/8229993-restricted-countries-policy",
+      "what": "Restricted countries",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.myfundedfutures.com/en/articles/8528335-overview-of-supported-platforms-at-mffu",
+      "what": "Supported platforms",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "NinjaTrader",
+    "Tradovate",
+    "TradingView",
+    "Quantower",
+    "Volumetrica",
+    "DeepChart",
+    "ATAS",
+    "Hyperprop"
+  ],
+  "data_feed": null,
+  "instruments": "Standardized futures on US regulated exchanges; program runs in a simulated environment",
+  "account_models": [
+    {
+      "name": "Rapid (intraday drawdown) 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-intraday",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "stops trailing at starting balance + 100 (intraday trailing from equity high-water mark in sim funded)",
+        "notes": "Eval uses an EOD max loss of 2000; sim funded uses intraday trailing. Rapid plan page itself is inconsistent on type. Sizes 25K/100K/150K: target 1500/6000/9000, drawdown 1000/3000/4500. Contract limits conflict across pages (50K: 5/50 on help article, reduced to 4/40 for new purchases from 2026-12-08)."
+      },
+      "daily_loss_limit": "None (a DLL variant with 1000 DLL in eval exists)",
+      "consistency_rule": "50% during evaluation only; none in sim funded or for payouts",
+      "min_trading_days": null,
+      "max_contracts": "5 minis / 50 micros (4/40 for purchases from 2026-12-08)",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Page shows 'starting at 125' without size mapping; no activation fee."
+    },
+    {
+      "name": "Rapid EOD 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": false,
+        "locks_at": "locks at 100 (start + 100)",
+        "notes": "Moves only on new end-of-day highs."
+      },
+      "daily_loss_limit": "None",
+      "consistency_rule": "30% during evaluation only; none for payouts",
+      "min_trading_days": null,
+      "max_contracts": "3 minis / 30 micros",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "No activation fee. A Rapid EOD with DLL variant exists."
+    },
+    {
+      "name": "Builder 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": false,
+        "locks_at": "locks at +100 above start; resets to 100 after first payout",
+        "notes": "Add-on reduces drawdown to 1500. 25K/100K/150K: 1000/3000/4500."
+      },
+      "daily_loss_limit": 1000,
+      "consistency_rule": "50% at payout stage (none in eval)",
+      "min_trading_days": "2 qualifying days per payout cycle",
+      "max_contracts": "4 minis / 40 micros (25K 2/20, 100K 6/60, 150K 9/90)",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Price not recorded: see the official page."
+    },
+    {
+      "name": "Pro 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": false,
+        "locks_at": "starting balance + 100 after first approved payout",
+        "notes": "Sizes 50K/100K/150K only: 2000/3000/4500."
+      },
+      "daily_loss_limit": "None",
+      "consistency_rule": "50% in eval; none in funded",
+      "min_trading_days": 2,
+      "max_contracts": "Eval 3 minis/30 micros; funded 3/3 (100K 6, 150K 9)",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Price not recorded: see the official page."
+    },
+    {
+      "name": "Signature plans (legacy/other)",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Payout page: anytime payouts, no consistency, min withdrawal 100 (5K) or 250 (10K, 20K). Flex/Core are legacy."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "Rapid 90/10 (sim funded, since 2026-01-12); Builder 80/20; Pro 80/20",
+    "payout_conditions": "Rapid: daily payouts, first payout 24h after first trade once buffer cleared (50K 2100; 100K 3100; 150K 4600) and 500 net profit per later cycle. Builder: buffer cleared, 50% consistency, 2 qualifying days, net profit at least the min payout since last payout. Pro: every 14 calendar days from first trade, buffer cleared, 1000 min, one trade per 7 days to stay active.",
+    "min_payout": "Rapid 500; Builder 250/500/1000/1500 (25K/50K/100K/150K); Pro 1000",
+    "payout_frequency": "Rapid daily; Builder as fast as 2 days (other page says bi-weekly); Pro every 14 days",
+    "payout_cap_note": "Builder max per cycle 1000/2000/3000/3500 by size; Pro up to 100000 per payout and 100000 total in sim funded stage; Rapid no cap stated.",
+    "lifetime_payout_limit_note": "Builder: max 5 sim payouts then live. Pro: 100000 total sim payouts per user. Live transition: Rapid after 10000 net profit in a day or risk approval; Builder after 5 consecutive payouts; Pro review after 3 consecutive payouts or 20000 profit."
+  },
+  "trading_rules": {
+    "news_trading": "restricted",
+    "overnight_holding": "forbidden",
+    "must_flat_before": null,
+    "bots_ea_policy": "Automated strategies allowed if they do not exploit favorable simulated fills; live automation must follow CME guidance. High-frequency trading not allowed. Pro plan has a Consistent Trading Policy monitoring behavior outside professional norms.",
+    "copy_trading_policy": "Copy trading across your own accounts is permitted (Tradesyncer preferred, Tradovate group copier, third-party copiers allowed; user fully responsible). Copying other traders' entries/exits and coordinated identical/opposite strategies across unconnected accounts are prohibited.",
+    "scalping_limits": "Scalping not named; exploiting missing slippage with tight brackets or gapped/illiquid markets prohibited.",
+    "other_prohibited": [
+      "hedging of any kind incl. mini vs micro on same underlying",
+      "HFT",
+      "Tier 1 news trading on Rapid and Pro sim funded accounts (flat 2 min before to 2 min after; allowed in evals and Builder)",
+      "news straddles/strangles",
+      "sharing devices between traders"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "prices (unclear on plan pages)",
+    "must_flat_before time not found",
+    "conflicting contract limits and drawdown type on Rapid plan page",
+    "data feed",
+    "other News releases beyond T1 list detail",
+    "Builder payout cadence conflict (2 days vs bi-weekly)"
+  ]
+}

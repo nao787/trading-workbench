@@ -1,0 +1,103 @@
+{
+  "name": "HyroTrader",
+  "slug": "hyrotrader",
+  "market": [
+    "crypto"
+  ],
+  "website": "https://www.hyrotrader.com",
+  "sources": [
+    {
+      "url": "https://www.hyrotrader.com/trading-rules/",
+      "what": "trading rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://www.hyrotrader.com/evaluation/",
+      "what": "how the challenge works",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "Own Bybit or BloFin demo account",
+    "Hyro platform",
+    "Tealstreet and Tiger terminals (not for US residents)"
+  ],
+  "data_feed": "real exchange market data on demo accounts",
+  "instruments": "USDT perpetual futures. Spot, USDC perpetuals, COIN-M futures and options are prohibited.",
+  "account_models": [
+    {
+      "name": "Hyro Core / One-Step / Two-Step",
+      "start_balance": null,
+      "profit_target": "10% (Step 1)",
+      "drawdown": {
+        "type": "static",
+        "amount": "8% max loss",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Daily drawdown 4%; limits are static from starting balance. Table columns not clearly mapped to programs."
+      },
+      "daily_loss_limit": "4%",
+      "consistency_rule": "no single day counts more than 40% of the target",
+      "min_trading_days": 3,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "Core from 9",
+      "price_note": "USD; sizes and full pricing not on the fetched pages"
+    },
+    {
+      "name": "Hyro Instant",
+      "start_balance": null,
+      "profit_target": null,
+      "drawdown": {
+        "type": "static",
+        "amount": null,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "A single trade losing more than 2% of initial balance gives a warning; a second ends the account."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": null
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "80%, up to 90% at firm discretion",
+    "payout_conditions": "Each payout covers profit up to 5% of starting balance; paid in USDT or USDC, usually within 24 h; One/Two-Step return the entry fee with the first payout.",
+    "min_payout": null,
+    "payout_frequency": null,
+    "payout_cap_note": "5% of starting balance per payout",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "allowed (news-only strategies prohibited)",
+    "overnight_holding": "allowed",
+    "must_flat_before": null,
+    "bots_ea_policy": null,
+    "copy_trading_policy": null,
+    "scalping_limits": null,
+    "other_prohibited": [
+      "martingale",
+      "hedging across multiple accounts",
+      "more than 5% of initial balance in low-cap coins",
+      "combining spot and margin",
+      "VPN to bypass US terminal restrictions"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "account sizes and prices",
+    "leverage",
+    "min payout and frequency",
+    "bot/EA policy",
+    "copy trading policy",
+    "US eligibility for the challenge itself",
+    "mapping of rule table columns to programs",
+    "options not offered (explicitly prohibited)"
+  ]
+}

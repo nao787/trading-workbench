@@ -1,0 +1,150 @@
+{
+  "name": "E8 Markets",
+  "slug": "e8-markets",
+  "market": [
+    "forex-cfd",
+    "crypto",
+    "futures"
+  ],
+  "website": "https://e8markets.com",
+  "sources": [
+    {
+      "url": "https://help.e8markets.com/en/articles/11775980-e8-one",
+      "what": "E8 One rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/18310577-e8-classic-v-2",
+      "what": "E8 Classic v2 rules and prices",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/13106558-all-product-overviews-e8-one-vs-e8-zero-vs-e8-pro-vs-e8-signature-vs-e8-classic",
+      "what": "product comparison",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/11769446-daily-drawdown",
+      "what": "daily drawdown definition",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/6929927-trading-policies-and-prohibited-trading-strategies",
+      "what": "prohibited strategies",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/9185497-can-i-trade-news",
+      "what": "news trading",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/5514966-can-i-hold-positions-overnight-and-trade-over-the-weekend",
+      "what": "overnight/weekend",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/5515409-can-i-use-indicators-or-expert-advisors-when-trading-the-e8-account",
+      "what": "EA policy",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/9453418-is-there-any-consistency-rule",
+      "what": "consistency",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/collections/3103954-trading-platforms",
+      "what": "platform guide list",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.e8markets.com/en/articles/9799834-available-trading-platforms",
+      "what": "platform table (search snippet only)",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "MT5 (non-US only)",
+    "cTrader (non-US only)",
+    "Match-Trader",
+    "TradeLocker",
+    "E8 Terminal (Perpetual Futures)"
+  ],
+  "data_feed": null,
+  "instruments": "Classic Markets (forex, indices, metals, energy, crypto, stocks) and Perpetual Futures (crypto, stocks, indices etc., netting), simulated 'SimFi' accounts; separate E8 Futures product exists (not covered)",
+  "account_models": [
+    {
+      "name": "E8 One (SimFi Challenge)",
+      "start_balance": null,
+      "profit_target": "6% closed profit",
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "4% dynamic drawdown based on highest closed balance; moves up only when profit is closed; locks at initial balance level",
+        "includes_unrealized": false,
+        "locks_at": "initial balance",
+        "notes": "Type labelled 'dynamic (trailing), moves only when a profit is closed' on official page."
+      },
+      "daily_loss_limit": "3% of initial balance per day (customisable at checkout, default 4% per daily-drawdown article); based on day's starting balance; breach if either equity or balance hits the level; resets 00:00 server time",
+      "consistency_rule": "None in Challenge; 40% best-day rule in Performance stage",
+      "min_trading_days": 0,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Sizes/prices not on rules page. Unlimited days but one trade must be placed and closed every 60 days. Performance payout: net profit must exceed 50% of daily drawdown."
+    },
+    {
+      "name": "E8 Classic v2 (SimFi Challenge)",
+      "start_balance": 50000,
+      "profit_target": "8% closed profit",
+      "drawdown": {
+        "type": "static",
+        "amount": "4% of initial balance, fixed, never trailing",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": null
+      },
+      "daily_loss_limit": "2% of initial balance, optional (can be deselected at checkout); reference is the higher of starting balance or starting equity, so overnight floating profit can tighten it",
+      "consistency_rule": null,
+      "min_trading_days": 0,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": 449,
+      "price_note": "USD for 50K with 2% daily drawdown (629 without). Other sizes: 2K 29/36, 5K 59/69, 10K 119/129, 25K 229/319. One trade every 60 days required."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "Classic: 80% or 90%. One: up to 100% (80/90/100 options). Pro: 80% or 100%. Signature: 80%.",
+    "payout_conditions": "Classic: payouts requestable daily, minimum profit USD 100, request at least USD 125 at 80% split or USD 112 at 90%. One: net profit must exceed 50% of daily drawdown and 40% best-day rule. Pro: needs 1% profit, 2% daily profit cap, drawdown static after first payout request. Zero (futures) max 5 payouts per account.",
+    "min_payout": "Classic: USD 100 profit",
+    "payout_frequency": "Classic: daily on demand",
+    "payout_cap_note": "Signature and Zero have payout caps; Classic, One and Pro do not",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "Challenge: no restriction. Classic performance: profits within 5 min of news count at 40%. One performance: no trading from 5 min before to 5 min after high-impact news (profit may be deducted). Pro: unrestricted. News-based directional/straddle strategies not permitted.",
+    "overnight_holding": "allowed",
+    "must_flat_before": null,
+    "bots_ea_policy": "Third-party EAs allowed, but several users running the same EA/trades can lead to termination; own EA recommended. Limits: max ticket 50 lots (20 on XAUUSD), 100 open orders, 2,000 server requests/day, 2,000 positions/day.",
+    "copy_trading_policy": "Allowed only across accounts that all belong to you; cooperating with others not allowed",
+    "scalping_limits": null,
+    "other_prohibited": [
+      "hedging, including across multiple accounts of the same trader",
+      "E8 One: all-or-nothing trading (risking the whole daily drawdown on one trade); E8 may cap risk at 1% per trade idea",
+      "random interviews by E8 risk team on E8 One",
+      "extreme trading behaviour may trigger a risk review"
+    ]
+  },
+  "us_note": "Platform table says MT5 and cTrader are non-US only; US clients use TradeLocker and Match-Trader. Help-center country lists conflict with homepage (snippet-level); verify.",
+  "confidence": "medium",
+  "missing": [
+    "E8 Pro and E8 Zero detailed rules, profit targets, sizes and prices (only comparison table read)",
+    "E8 One sizes and prices",
+    "leverage on Classic Markets for Classic v2 shown only for crypto-style list; One: forex 1:30, indices 1:15",
+    "E8 Classic max-loss reference (balance vs equity for the 4% static limit)",
+    "restricted country list conflict (Accepted Countries article not read)",
+    "platform table and country article read via search snippets only"
+  ]
+}

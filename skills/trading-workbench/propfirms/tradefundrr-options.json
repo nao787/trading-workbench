@@ -1,0 +1,71 @@
+{
+  "name": "TradeFundrr Options Prop",
+  "slug": "tradefundrr-options",
+  "market": [
+    "options"
+  ],
+  "website": "https://tradefundrr.com",
+  "sources": [
+    {
+      "url": "https://tradefundrr.com/options-trader-funding/prop/faq/",
+      "what": "Options Prop FAQ",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "TradeFundrr Trader by DX (only)"
+  ],
+  "data_feed": null,
+  "instruments": "Options on hundreds of liquid US underlyings incl. SPX, SPY, QQQ, IWM, TSLA, NVDA; long options, spreads, iron condors, butterflies; credit positions up to buying power; up to 20 contracts per leg.",
+  "account_models": [
+    {
+      "name": "Options Prop 25K buying power",
+      "start_balance": 25000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 3000,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Based on highest end-of-day balance; never moves down; breach closes the account."
+      },
+      "daily_loss_limit": 1000,
+      "consistency_rule": "best profitable session <= 30% of total profit",
+      "min_trading_days": "5 profitable sessions of at least 250 net profit each (payout qualification)",
+      "max_contracts": "20 per leg",
+      "time_limit_days": null,
+      "price": 1499,
+      "price_note": "USD one-time plus 99 per month for data and services; no evaluation stage; daily loss pauses trading for the session only"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "80/20 (implied by min payout example)",
+    "payout_conditions": "First payout needs at least 1250 total profit and the consistency rule; up to 50% of eligible profit per cycle.",
+    "min_payout": "250 (200 after split)",
+    "payout_frequency": "requests processed every Friday",
+    "payout_cap_note": "50% of eligible profits per payout cycle",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": null,
+    "overnight_holding": "forbidden",
+    "must_flat_before": "3:55 PM ET (trading window 9:30-15:55 ET, Mon-Fri)",
+    "bots_ea_policy": "Not permitted: manual intraday only; bots and fully automated strategies banned.",
+    "copy_trading_policy": null,
+    "scalping_limits": "minimum hold 15 seconds per trade",
+    "other_prohibited": [
+      "swing positions"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "US eligibility (told to check with support)",
+    "news policy",
+    "copy trading policy",
+    "explicit split wording",
+    "other TradeFundrr options tiers (Instant Funding, Incubator) not read",
+    "terms page not read"
+  ]
+}

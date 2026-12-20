@@ -1,0 +1,121 @@
+{
+  "name": "Trade The Pool",
+  "slug": "trade-the-pool",
+  "market": [
+    "stocks"
+  ],
+  "website": "https://tradethepool.com",
+  "sources": [
+    {
+      "url": "https://tradethepool.com/the-program/",
+      "what": "program page and FAQ (page contains conflicting figures)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://tradethepool.com/program-terms/",
+      "what": "program terms",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://tradethepool.com/fundamental/stock-prop-firms-explained",
+      "what": "firm guide",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "Trader Evolution (web, Windows, iOS, Android)"
+  ],
+  "data_feed": "Nasdaq-based prices inside the TTP platform",
+  "instruments": "US-listed stocks and ETFs (simulated); no options, no index futures. Pre/post-market and overnight (Blue Ocean) on selected symbols.",
+  "account_models": [
+    {
+      "name": "Day Trading (MAX / FLEX)",
+      "start_balance": null,
+      "profit_target": "6% of account",
+      "drawdown": {
+        "type": "other",
+        "amount": null,
+        "includes_unrealized": true,
+        "locks_at": "max drawdown moves to initial balance once equity reaches 3x the daily-loss amount",
+        "notes": "Daily Loss (equity vs start-of-day realized balance) triggers a Daily Pause until next trading day; overall breach ends the account. Exact amounts not clear on pages."
+      },
+      "daily_loss_limit": "Daily Pause about 2% (page also shows 3% in places)",
+      "consistency_rule": "MAX: best position <= 30% of target; FLEX: <= 50%",
+      "min_trading_days": "FLEX payouts need 3 profitable days of >=0.5% within a cycle",
+      "max_contracts": null,
+      "time_limit_days": "MAX Day 60 days; FLEX unlimited (pages conflict)",
+      "price": null,
+      "price_note": "Price not recorded: see the official page."
+    },
+    {
+      "name": "Swing Trading (MAX / FLEX)",
+      "start_balance": null,
+      "profit_target": "15% of account",
+      "drawdown": {
+        "type": "other",
+        "amount": "7% of buying power",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Daily Pause 3%."
+      },
+      "daily_loss_limit": "Daily Pause 3%",
+      "consistency_rule": "MAX: 30% eval / 70% funded of best position; FLEX: 50%",
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": "MAX Swing 100 days",
+      "price": "from 69 (2K) to 1240 (40K)",
+      "price_note": "USD one-time"
+    },
+    {
+      "name": "Edge 50K / 100K",
+      "start_balance": null,
+      "profit_target": "6%",
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "4%",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Daily loss 2.5% (50K) or 1.8% (100K), calculated EOD; breach disables account permanently."
+      },
+      "daily_loss_limit": "2.5% / 1.8%",
+      "consistency_rule": "none in evaluation; 40% on Pro stage",
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "156-285 (50K), 266-545 (100K)",
+      "price_note": "USD one-time"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "70% (MAX/FLEX); Edge 80%; some larger tiers listed 80%",
+    "payout_conditions": "Request 14 days after inception or last payout; account must hold at least 300 after closing positions; minimum trades required (5 swing, 10 FLEX day, 20 MAX day).",
+    "min_payout": "300 (150 on 5K); Edge 500",
+    "payout_frequency": "every 14 days at the earliest",
+    "payout_cap_note": "Edge: max 1500 (50K) or 2000 (100K) per withdrawal",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "allowed",
+    "overnight_holding": "allowed",
+    "must_flat_before": "Day programs: liquidation at 3:50 PM ET; swing may hold overnight (no holds over earnings nights, ex-dividend for shorts)",
+    "bots_ea_policy": "Automated trading is in beta (about 2 requests/min target, TTP can require approval or revoke); third-party auto-copy tools prohibited.",
+    "copy_trading_policy": "Manual copying limited to two accounts you control with fixed size pairings; built-in copy feature only on evaluation accounts.",
+    "scalping_limits": "Min hold 30-60 s; min 10 cents price move per share; opening orders <= 5% of previous 1-min candle volume; min daily volume 200k shares regular hours.",
+    "other_prohibited": [
+      "trading during halts",
+      "wash trading across accounts within 30 minutes",
+      "layering entries to bypass 5% volume rule",
+      "new trades on earnings nights"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "US client eligibility",
+    "exact Day-program drawdown amounts",
+    "account start balance per tier",
+    "reconciliation of conflicting figures between program page and terms",
+    "Options not offered (confirmed absent)"
+  ]
+}

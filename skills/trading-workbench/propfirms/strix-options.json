@@ -1,0 +1,114 @@
+{
+  "name": "Strix Options Funding",
+  "slug": "strix-options",
+  "market": [
+    "options"
+  ],
+  "website": "https://strixoptionsfunding.com",
+  "sources": [
+    {
+      "url": "https://strixoptionsfunding.com/",
+      "what": "homepage with plan table and FAQ",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://strixoptionsfunding.com/rules",
+      "what": "rules page (first part only)",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "RixTrade (Strix dashboard)"
+  ],
+  "data_feed": null,
+  "instruments": "Options only, on an approved ticker whitelist (index options SPX, XSP, RUT cited; SPY, QQQ and others seen). 0-DTE allowed on supported SPX/SPY expiries.",
+  "account_models": [
+    {
+      "name": "Strix (10K-100K)",
+      "start_balance": "10000 / 25000 / 50000 / 100000",
+      "profit_target": "12% of account",
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "6% (3000 on 50K)",
+        "includes_unrealized": null,
+        "locks_at": "starting balance in funded accounts; first payout also locks it",
+        "notes": "Floor never moves down."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "179 / 299 / 419 / 569",
+      "price_note": "USD one-time; one paid reset at 10% below price; funded activation 69 / 89 / 119 / 149. Spreads and multi-leg allowed (Level 5 language)."
+    },
+    {
+      "name": "Express (10K-100K)",
+      "start_balance": "10000 / 25000 / 50000 / 100000",
+      "profit_target": "8% of account",
+      "drawdown": {
+        "type": "trailing-intraday",
+        "amount": "4%",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Buy-only: long calls and puts plus selling to close."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "119 / 179 / 229 / 339",
+      "price_note": "USD one-time; funded activation fees same as Strix"
+    },
+    {
+      "name": "Strix Pro (10K-100K)",
+      "start_balance": "10000 / 25000 / 50000 / 100000",
+      "profit_target": "12% of account",
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "6%",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Buying plus finite-loss selling (credit/debit spreads); naked shorts need a hedge on same root and expiry."
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": "198 / 398 / 798 / 1598",
+      "price_note": "USD one-time; no funded activation fee"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "80%",
+    "payout_conditions": "8 qualifying winning days per cycle (realized profit after fees of 100 on 10K/25K, 150 on 50K, 200 on 100K); one payout up to 50% of profit and a rising per-payout cap; Strix Pro also needs cycle net profit of 15% of peak assessed risk.",
+    "min_payout": "250 (10K), 500 (25K), 1000 (50K), 2000 (100K)",
+    "payout_frequency": "no fixed schedule; cycle-based",
+    "payout_cap_note": "example Strix 50K caps: 1000, 1500, 2000, 3000 for payouts 1-4",
+    "lifetime_payout_limit_note": "Live stage is invitation-only with real capital, 80/20, no caps, 100 minimum withdrawal"
+  },
+  "trading_rules": {
+    "news_trading": "allowed",
+    "overnight_holding": "allowed",
+    "must_flat_before": "expiring positions auto-closed on expiry day (3:55 PM ET per FAQ, 4:10 PM ET for SPY/QQQ/IWM/DIA; rules page says 4 PM)",
+    "bots_ea_policy": null,
+    "copy_trading_policy": "copy-to-other-accounts listed as a feature on all plans",
+    "scalping_limits": null,
+    "other_prohibited": [
+      "orders outside the ticker whitelist are blocked"
+    ]
+  },
+  "confidence": "medium",
+  "missing": [
+    "bot/automation policy",
+    "daily loss limit (none stated)",
+    "trader-side prohibited practices",
+    "ticker whitelist contents",
+    "KYC and restricted countries",
+    "terms page and rest of long rules/FAQ pages (only first 100k chars read)"
+  ]
+}

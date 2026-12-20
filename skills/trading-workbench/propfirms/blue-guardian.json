@@ -1,0 +1,146 @@
+{
+  "name": "Blue Guardian",
+  "slug": "blue-guardian",
+  "market": [
+    "forex-cfd",
+    "futures"
+  ],
+  "website": "https://blueguardian.com",
+  "sources": [
+    {
+      "url": "https://blueguardian.com/faq/articles/18426782-1-step-standard-rules",
+      "what": "1 Step Standard rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426783-2-step-standard-rules",
+      "what": "2 Step Standard rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/14061082-instant-standard-account-rules",
+      "what": "Instant Standard rules",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426719-prohibited-trading-strategies",
+      "what": "prohibited strategies",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://blueguardian.com/faq/articles/18426740-trading-platforms",
+      "what": "platforms",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.blueguardian.com/en/articles/18426607-who-can-sign-up-age-and-restricted-countries",
+      "what": "restricted countries (search snippet only)",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://blueguardian.com/faq",
+      "what": "FAQ index",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": true,
+  "platforms": [
+    "MetaTrader 5",
+    "Match-Trader",
+    "NinjaTrader/Tradovate (Futures)"
+  ],
+  "data_feed": null,
+  "instruments": "CFDs (FX, indices, commodities, crypto) on simulated accounts; separate Futures program exists",
+  "account_models": [
+    {
+      "name": "1 Step Standard (CFD)",
+      "start_balance": 100000,
+      "profit_target": "9%",
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "6% trailing, measured from highest closed balance; locks at starting balance once +6% reached; does not reset after payout",
+        "includes_unrealized": false,
+        "locks_at": "starting balance at +6% profit",
+        "notes": "Closed P&L, swaps and commissions count."
+      },
+      "daily_loss_limit": "4% of starting balance, 5:00 PM New York reset, from the higher of balance or equity",
+      "consistency_rule": null,
+      "min_trading_days": "3 days with at least 0.5% profit each",
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Sizes/prices not on rules page (100K shown as example)."
+    },
+    {
+      "name": "2 Step Standard (CFD)",
+      "start_balance": 100000,
+      "profit_target": "8% phase 1, 4% phase 2",
+      "drawdown": {
+        "type": "static",
+        "amount": "8% static from starting balance, includes open trades",
+        "includes_unrealized": true,
+        "locks_at": null,
+        "notes": null
+      },
+      "daily_loss_limit": "4% of starting balance, 5:00 PM New York reset, from the higher of balance or equity",
+      "consistency_rule": null,
+      "min_trading_days": "3 days with at least 0.5% profit each",
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Search snippet also lists 2 Step Nano: 8%/5%, 3% daily, 10% static, no min days (page not read)."
+    },
+    {
+      "name": "Instant Standard (CFD)",
+      "start_balance": 100000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": "6% trailing below highest closed balance; locks at starting balance at +6%",
+        "includes_unrealized": false,
+        "locks_at": "starting balance at +6% profit",
+        "notes": null
+      },
+      "daily_loss_limit": "3% of starting balance, 5:00 PM New York reset, from the higher of balance or equity",
+      "consistency_rule": "Best day under 20% of total profit per payout period (15% on 300K and 400K)",
+      "min_trading_days": "5 days with at least 0.5% profit each",
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Sizes 100K-400K mentioned; first two payouts capped at USD 10,000 each on 200K+."
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "1 Step and 2 Step: 85% (90% with add-on); Instant: 80% (90% with add-on)",
+    "payout_conditions": "Balance above start, min trading days met, no violations, all positions closed. After drawdown locks (+6%), must leave 1% of starting balance as buffer. Guardian Shield: combined floating loss of 2% (1% on Instant) closes trades; first trigger permanently cuts split to 50%, second permanently breaches account.",
+    "min_payout": "USD 100 crypto, USD 500 Rise",
+    "payout_frequency": "Every 14 days (7 days with add-on) for 1/2 Step, first payout 14 days after first trade; Instant on demand once requirements met",
+    "payout_cap_note": "Instant 200K-400K first two payouts capped USD 10,000",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "allowed in evaluation; funded accounts may not open or close trades from 5 min before to 5 min after high-impact news on affected instruments",
+    "overnight_holding": "allowed",
+    "must_flat_before": null,
+    "bots_ea_policy": "CFD: own-setup EAs allowed; VPN/VPS allowed but not to bypass copy/group rules; HFT and arbitrage bots banned. Futures: fully automated systems/bots/AI banned; semi-automated allowed with active monitoring; over 200 trades per day banned.",
+    "copy_trading_policy": "CFD: only between accounts you legally own. Futures: allowed with copier only between own accounts; copying others or signals banned.",
+    "scalping_limits": "Funded CFD: minimum 2-minute hold per trade (not in evaluation); tick scalping (under 2 min) profits removed. Futures microscalping limited.",
+    "other_prohibited": [
+      "hedging between accounts, coordinated trading, letting others trade your account",
+      "exploiting platform errors, delayed data, lack of slippage in simulation",
+      "trade emulators",
+      "gambling: using over 80% of margin on open trades",
+      "Futures: martingale, hedging within account, stacking limit orders",
+      "leverage CFD evaluation: FX 1:50, indices/commodities 1:20 (1:10 on funded, Instant FX 1:30), crypto 1:2"
+    ]
+  },
+  "us_note": "Platforms page: US clients on CFD can only use Match-Trader. A newer help article (snippet only) says Match-Trader or TradeLocker. TradeLocker discontinued for new CFD purchases from 2026-11-20.",
+  "confidence": "medium",
+  "missing": [
+    "account sizes and prices",
+    "2 Step Nano, Instant Starter, Path to Live and Futures program rules (only titles or snippets)",
+    "restricted-country list (article read via snippet only)",
+    "1 Step and 2 Step funded-stage consistency rule (none stated)"
+  ]
+}

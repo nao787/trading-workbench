@@ -1,0 +1,722 @@
+{
+ "alpha-futures|https://help.alpha-futures.com/en/collections/9730678-trading-rules-and-parameters": {
+  "hash": "2323e781fce22a21",
+  "len": 531,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/9491999-maximum-loss-limit-mll": {
+  "hash": "ae0d02c28a9eb134",
+  "len": 2130,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/9492014-daily-loss-guard": {
+  "hash": "3a287d0da9093121",
+  "len": 2011,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/9492048-consistency-rule": {
+  "hash": "b28936c5d7ba8e47",
+  "len": 3199,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/9492051-payout-policy": {
+  "hash": "f22cc56cd5d55408",
+  "len": 3735,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/9492063-news-trading-policy": {
+  "hash": "478f9fc4fc0416d3",
+  "len": 1710,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/9508585-prohibited-trading-practices": {
+  "hash": "cd7664b752a5b9b7",
+  "len": 4938,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/10573989-copy-trading": {
+  "hash": "2f6d8c8e85f47ac8",
+  "len": 1153,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/12757982-inactivity-rule": {
+  "hash": "34ac3a12d420dbca",
+  "len": 512,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/11632512-standard-account-overview": {
+  "hash": "6b5cf76737854c98",
+  "len": 2284,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/11634907-advanced-account-overview": {
+  "hash": "c8209cfa0ca818ea",
+  "len": 2523,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/11771813-zero-account-overview": {
+  "hash": "9cc2e3773917438c",
+  "len": 2405,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/15838742-direct-account-overview": {
+  "hash": "104c890de4a2f74a",
+  "len": 2513,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/18783028-alpha-daily-account-overview": {
+  "hash": "518cee4837812428",
+  "len": 2332,
+  "date": "2026-12-20"
+ },
+ "alpha-futures|https://help.alpha-futures.com/en/articles/19007898-static-account-overview": {
+  "hash": "d19d3976f21fee5b",
+  "len": 1718,
+  "date": "2026-12-20"
+ },
+ "bitfunded|https://bitfunded.gitbook.io/support/introduction/prohibited-trading-strategies": {
+  "hash": "3ac9eb68fde89c2e",
+  "len": 8475,
+  "date": "2026-12-20"
+ },
+ "bitfunded|https://bitfunded.gitbook.io/support/introduction/challenge-type.md": {
+  "hash": "282b0dbfa89b3ed0",
+  "len": 1608,
+  "date": "2026-12-20"
+ },
+ "bitfunded|https://bitfunded.gitbook.io/support/common-questions/how-to-withdraw.md": {
+  "hash": "8c646104243a8522",
+  "len": 5655,
+  "date": "2026-12-20"
+ },
+ "blue-guardian|https://blueguardian.com/faq/articles/18426782-1-step-standard-rules": {
+  "hash": "f8dc772927fc2346",
+  "len": 10029,
+  "date": "2026-12-20"
+ },
+ "blue-guardian|https://blueguardian.com/faq/articles/18426783-2-step-standard-rules": {
+  "hash": "14bf5eb03c6e1721",
+  "len": 9114,
+  "date": "2026-12-20"
+ },
+ "blue-guardian|https://blueguardian.com/faq/articles/14061082-instant-standard-account-rules": {
+  "hash": "1c8399ae4dbf5396",
+  "len": 10425,
+  "date": "2026-12-20"
+ },
+ "blue-guardian|https://blueguardian.com/faq/articles/18426719-prohibited-trading-strategies": {
+  "hash": "92045ac4b1350772",
+  "len": 8469,
+  "date": "2026-12-20"
+ },
+ "blue-guardian|https://blueguardian.com/faq/articles/18426740-trading-platforms": {
+  "hash": "fd2d5bfc8eb3e664",
+  "len": 7421,
+  "date": "2026-12-20"
+ },
+ "blue-guardian|https://help.blueguardian.com/en/articles/18426607-who-can-sign-up-age-and-restricted-countries": {
+  "hash": "cd613a0a328dc04b",
+  "len": 7746,
+  "date": "2026-12-20"
+ },
+ "blue-guardian|https://blueguardian.com/faq": {
+  "hash": "a5df8bd0ea54f2c2",
+  "len": 5407,
+  "date": "2026-12-20"
+ },
+ "bulenox|https://bulenox.com/": {
+  "hash": "fb37e93e7de01552",
+  "len": 5372,
+  "date": "2026-12-20"
+ },
+ "bulenox|https://bulenox.com/accounts-pricing?risk=trailing": {
+  "hash": "c14039dba976f53e",
+  "len": 4436,
+  "date": "2026-12-20"
+ },
+ "bulenox|https://bulenox.com/help-center/qualification": {
+  "hash": "44b9eb59b1c0a41b",
+  "len": 4303,
+  "date": "2026-12-20"
+ },
+ "bulenox|https://bulenox.com/help-center/fast-track": {
+  "hash": "29f1c9038038027d",
+  "len": 3646,
+  "date": "2026-12-20"
+ },
+ "bulenox|https://bulenox.com/faq": {
+  "hash": "ddfabb54f9834f54",
+  "len": 2663,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/11775980-e8-one": {
+  "hash": "92d78e5a559addd0",
+  "len": 4999,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/18310577-e8-classic-v-2": {
+  "hash": "aa8ab3ca57aefc14",
+  "len": 5132,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/13106558-all-product-overviews-e8-one-vs-e8-zero-vs-e8-pro-vs-e8-signature-vs-e8-classic": {
+  "hash": "016f51e01e4d4469",
+  "len": 5651,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/11769446-daily-drawdown": {
+  "hash": "33d90cc186db2d19",
+  "len": 4088,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/6929927-trading-policies-and-prohibited-trading-strategies": {
+  "hash": "6fa9cf24cc2465b3",
+  "len": 4782,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/9185497-can-i-trade-news": {
+  "hash": "b214157f6a212e57",
+  "len": 3953,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/5514966-can-i-hold-positions-overnight-and-trade-over-the-weekend": {
+  "hash": "78a4d08d2dd51a20",
+  "len": 1763,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/5515409-can-i-use-indicators-or-expert-advisors-when-trading-the-e8-account": {
+  "hash": "41a8cf1c376184b7",
+  "len": 1636,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/9453418-is-there-any-consistency-rule": {
+  "hash": "7948d6358d4c3720",
+  "len": 896,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/collections/3103954-trading-platforms": {
+  "hash": "eeaf41fadbd0ad75",
+  "len": 1023,
+  "date": "2026-12-20"
+ },
+ "e8-markets|https://help.e8markets.com/en/articles/9799834-available-trading-platforms": {
+  "hash": "02eb4d7391351af1",
+  "len": 3166,
+  "date": "2026-12-20"
+ },
+ "elite-trader-funding|https://elitetraderfunding.app/help/elite-faq": {
+  "hash": "9475ee7e6c2baade",
+  "len": 1876,
+  "date": "2026-12-20"
+ },
+ "elite-trader-funding|https://elitetraderfunding.app/help/how-the-1-step-plan-works": {
+  "hash": "8e30097033400913",
+  "len": 18218,
+  "date": "2026-12-20"
+ },
+ "elite-trader-funding|https://elitetraderfunding.app/help/how-the-end-of-day-plan-works": {
+  "hash": "40b4828109bd8e7d",
+  "len": 15468,
+  "date": "2026-12-20"
+ },
+ "elite-trader-funding|https://elitetraderfunding.app/help/how-the-static-account-plan-works": {
+  "hash": "6efd2c5c63b45c5e",
+  "len": 15848,
+  "date": "2026-12-20"
+ },
+ "elite-trader-funding|https://elitetraderfunding.app/help/how-the-revamped-fast-track-plan-works": {
+  "hash": "65de8d4483223867",
+  "len": 12452,
+  "date": "2026-12-20"
+ },
+ "elite-trader-funding|https://elitetraderfunding.app/help/how-the-revamped-diamond-hands-plan-works": {
+  "hash": "4f6c5ed58076ffb8",
+  "len": 15225,
+  "date": "2026-12-20"
+ },
+ "elite-trader-funding|https://elitetraderfunding.app/help/trader-policies": {
+  "hash": "00dd572a47ad6ff2",
+  "len": 129580,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/trading-objectives/": {
+  "hash": "e7a5cc0402be45ef",
+  "len": 26542,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/2-step-challenge/": {
+  "hash": "b635b632f57f426b",
+  "len": 14962,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/": {
+  "hash": "71b4a5cc39f2268a",
+  "len": 16578,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/faq/which-platforms-can-i-use-for-trading/": {
+  "hash": "2360653e470c00ab",
+  "len": 13391,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/faq/what-are-the-account-specifications/": {
+  "hash": "73f3c838abe74731",
+  "len": 13759,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/faq/ftmo-swing-account-type/": {
+  "hash": "218c81162af13653",
+  "len": 14957,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/faq/who-can-join-ftmo/": {
+  "hash": "eb619bb8d977f9a0",
+  "len": 15699,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/forbidden-trading-practices/": {
+  "hash": "48f16fc9b8d43f48",
+  "len": 15433,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/faq/can-i-trade-news/": {
+  "hash": "7574261b8d963304",
+  "len": 15558,
+  "date": "2026-12-20"
+ },
+ "ftmo|https://ftmo.com/en/faq/can-i-hold-positions-overnight-or-over-the-weekend/": {
+  "hash": "5c62b69840a782d0",
+  "len": 13912,
+  "date": "2026-12-20"
+ },
+ "funded-futures-network|https://fundedfuturesnetwork.com/faq": {
+  "hash": "8782a7fedafe7842",
+  "len": 10323,
+  "date": "2026-12-20"
+ },
+ "funded-futures-network|https://fundedfuturesnetwork.com/accounts": {
+  "hash": "c4e879308ec28f06",
+  "len": 1914,
+  "date": "2026-12-20"
+ },
+ "funded-futures-network|https://fundedfuturesnetwork.com/payouts": {
+  "hash": "dbe0ae6c15374600",
+  "len": 4686,
+  "date": "2026-12-20"
+ },
+ "funded-futures-network|https://fundedfuturesnetwork.com/": {
+  "hash": "336eb1bfe185c3c7",
+  "len": 7304,
+  "date": "2026-12-20"
+ },
+ "funded-futures-network|https://app.fundedfuturesnetwork.com/nexus/rules": {
+  "hash": "e3b0c44298fc1c14",
+  "len": 0,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/17252927-stellar-1-step-account": {
+  "hash": "e2fc4dbce4db04ff",
+  "len": 15599,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/17255124-stellar-2-step-challenge": {
+  "hash": "aab672bad5019d53",
+  "len": 18354,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/17253243-stellar-instant-account": {
+  "hash": "a08e69c14c5ee4b8",
+  "len": 17079,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/8020351-what-are-the-restricted-prohibited-trading-strategies": {
+  "hash": "67ff21f6350737b5",
+  "len": 23707,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/8019805-what-is-the-copy-trading-rule-at-fundednext": {
+  "hash": "d7faff39ed1a6c89",
+  "len": 5787,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/10701447-is-news-trading-allowed-at-fundednext": {
+  "hash": "8bbda04158849b6c",
+  "len": 5138,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/11982358-does-fundednext-allow-holding-trades-over-the-night-weekend": {
+  "hash": "78bb220c91160dfc",
+  "len": 2849,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/8019808-which-platforms-can-i-use-for-trading-at-fundednext": {
+  "hash": "df5bddf17f94b73b",
+  "len": 2090,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/8020080-are-any-countries-restricted-on-fundednext-cfds": {
+  "hash": "a6ca31e36ab6f0c7",
+  "len": 3346,
+  "date": "2026-12-20"
+ },
+ "fundednext|https://help.fundednext.com/en/articles/8020084-how-can-i-withdraw-my-profits": {
+  "hash": "e947621ce020ea78",
+  "len": 5350,
+  "date": "2026-12-20"
+ },
+ "fundingpips|https://help.fundingpips.com/hc/en-us/articles/34502027344017-2-Step-Pro-Model": {
+  "hash": "fac0a04585a87d81",
+  "len": 7103,
+  "date": "2026-12-20"
+ },
+ "fundingpips|https://help.fundingpips.com/hc/en-us/articles/51307058233361-FundingPips-Legacy-Rules": {
+  "hash": "be54871bb751a654",
+  "len": 122814,
+  "date": "2026-12-20"
+ },
+ "fundingpips|https://help.fundingpips.com/en/articles/8535998-can-i-hold-trades-during-the-news-and-over-the-weekend": {
+  "hash": "f5feaca845640133",
+  "len": 4063,
+  "date": "2026-12-20"
+ },
+ "fxify-futures|https://futureify.com/": {
+  "hash": "518e576dfa20f788",
+  "len": 16006,
+  "date": "2026-12-20"
+ },
+ "fxify-futures|https://fxify.com/": {
+  "hash": "56549b6314afb966",
+  "len": 18817,
+  "date": "2026-12-20"
+ },
+ "fxify-futures|https://intercom.help/fxify-futures/en/articles/10235835-maximum-loss-limit-mll-at-fxify-futures": {
+  "hash": "8c6f9fa5e2d8773e",
+  "len": 2689,
+  "date": "2026-12-20"
+ },
+ "fxify-futures|https://intercom.help/fxify-futures/en/articles/10235841-daily-drawdown-limit-at-fxify-futures": {
+  "hash": "616de2f7066cc812",
+  "len": 1883,
+  "date": "2026-12-20"
+ },
+ "fxify-futures|https://intercom.help/fxify-futures/en/articles/10236826-fxify-futures-payout-policy-for-standard-and-expert-accounts": {
+  "hash": "b0123c7b30e242c5",
+  "len": 3693,
+  "date": "2026-12-20"
+ },
+ "fxify-futures|https://intercom.help/fxify-futures/en/articles/10236063-funded-account-parameters": {
+  "hash": "b10f5116f7355bb5",
+  "len": 1790,
+  "date": "2026-12-20"
+ },
+ "hyrotrader|https://www.hyrotrader.com/trading-rules/": {
+  "hash": "3d9432d4e1a72386",
+  "len": 5234,
+  "date": "2026-12-20"
+ },
+ "hyrotrader|https://www.hyrotrader.com/evaluation/": {
+  "hash": "79f51e9ed37dad63",
+  "len": 7214,
+  "date": "2026-12-20"
+ },
+ "kraken-prop|https://kraken.com/prop": {
+  "hash": "61c634087aa8fec0",
+  "len": 17182,
+  "date": "2026-12-20"
+ },
+ "kraken-prop|https://support.kraken.com/articles/prop-lite002": {
+  "hash": "cfbd1d1e0899558b",
+  "len": 18869,
+  "date": "2026-12-20"
+ },
+ "kraken-prop|https://support.kraken.com/articles/funded": {
+  "hash": "f06a2cde09c4cded",
+  "len": 24039,
+  "date": "2026-12-20"
+ },
+ "kraken-prop|https://support.kraken.com/articles/kraken-funded-vs-kraken-prop": {
+  "hash": "dd36afdacadc3498",
+  "len": 13739,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/12945790-lucidflex-evaluation-account": {
+  "hash": "9f44004fe1057faf",
+  "len": 1812,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/12945795-lucidflex-funded-account": {
+  "hash": "e13126e96087285e",
+  "len": 1624,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/12945796-lucidflex-payouts": {
+  "hash": "9c88d4f9c7f6592c",
+  "len": 3221,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/12890092-lucidpro-payouts": {
+  "hash": "21919799bca949c2",
+  "len": 3922,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/12890136-lucidpro-drawdown": {
+  "hash": "ad80e981f450f4f3",
+  "len": 1631,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/16226068-lucidpro-customization": {
+  "hash": "64e3e8ea16b70fc0",
+  "len": 2867,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/12890164-luciddirect-payout-objectives": {
+  "hash": "39bec6544892887d",
+  "len": 2509,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/16558826-new-live-structure": {
+  "hash": "c1238b5462284833",
+  "len": 6455,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/11404729-allowed-trading-times": {
+  "hash": "33e0823fcf083ccb",
+  "len": 1734,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/11404728-other-trading-activities": {
+  "hash": "fd5876b2d31404a0",
+  "len": 2984,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/11404736-prohibited-high-frequency-trading": {
+  "hash": "556eb9cdf9e4adcc",
+  "len": 2044,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/11404742-prohibited-microscalping": {
+  "hash": "b22a9ed73f5adb3d",
+  "len": 2578,
+  "date": "2026-12-20"
+ },
+ "lucid-trading|https://support.lucidtrading.com/en/articles/11404636-restricted-countries": {
+  "hash": "e8dca048ad4a0443",
+  "len": 1679,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://myfundedfutures.com/plans/rapid": {
+  "hash": "6869ba47a064fa8c",
+  "len": 15403,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://myfundedfutures.com/plans/builder": {
+  "hash": "0090d590cf64b3e8",
+  "len": 17986,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://myfundedfutures.com/plans/pro": {
+  "hash": "c4637fdced520c98",
+  "len": 15884,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/11994562-consistency-rule-at-my-fundedfutures": {
+  "hash": "d3d8a7974c032824",
+  "len": 2179,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/13745661-payout-policy-overview-best-and-fastest-prop-firm-payouts": {
+  "hash": "ce164d6801bcae91",
+  "len": 4414,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/13134709-rapid-plan-50k-a-comprehensive-look": {
+  "hash": "3dd7573f0a732af6",
+  "len": 3771,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/16158363-rapid-eod-50k-a-comprehensive-look": {
+  "hash": "419277dc85776bea",
+  "len": 5025,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/8230009-news-trading-policy": {
+  "hash": "207bc178437bfb70",
+  "len": 3591,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/8444599-fair-play-and-prohibited-trading-practices": {
+  "hash": "a5615a0f79d498dd",
+  "len": 4852,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/10771500-copy-trading-at-myfundedfutures": {
+  "hash": "a58574e2911900ac",
+  "len": 2356,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/8229993-restricted-countries-policy": {
+  "hash": "887d35aa4a3d632a",
+  "len": 3188,
+  "date": "2026-12-20"
+ },
+ "myfundedfutures|https://help.myfundedfutures.com/en/articles/8528335-overview-of-supported-platforms-at-mffu": {
+  "hash": "878222fa7b5cc081",
+  "len": 4100,
+  "date": "2026-12-20"
+ },
+ "strix-options|https://strixoptionsfunding.com/": {
+  "hash": "617c29e9eafa3cda",
+  "len": 399756,
+  "date": "2026-12-20"
+ },
+ "strix-options|https://strixoptionsfunding.com/rules": {
+  "hash": "617c29e9eafa3cda",
+  "len": 399756,
+  "date": "2026-12-20"
+ },
+ "take-profit-trader|https://takeprofittrader.com/": {
+  "hash": "03f530d64f20453d",
+  "len": 17976,
+  "date": "2026-12-20"
+ },
+ "take-profit-trader|https://try.takeprofittrader.com/TPT-FAQs-nf30r2-0526": {
+  "hash": "5d652f76aa928652",
+  "len": 10571,
+  "date": "2026-12-20"
+ },
+ "take-profit-trader|https://takeprofittraderhelp.zendesk.com/hc/en-us": {
+  "hash": "c7cd180186a0dc59",
+  "len": 238,
+  "date": "2026-12-20"
+ },
+ "the5ers|https://the5ers.com/challenge-programs-bootcamp-high-stakes-hyper-growth-explained/": {
+  "hash": "1bd215a4c3103d9b",
+  "len": 26618,
+  "date": "2026-12-20"
+ },
+ "the5ers|https://the5ers.com/faqs/how-does-the-hyper-growth-program-work/": {
+  "hash": "2f3e4599a1882e7a",
+  "len": 6852,
+  "date": "2026-12-20"
+ },
+ "the5ers|https://the5ers.com/faqs/what-is-drawdown-and-how-is-it-calculated/": {
+  "hash": "6f7545e18dd0e0e7",
+  "len": 6262,
+  "date": "2026-12-20"
+ },
+ "the5ers|https://the5ers.com/faqs/what-is-the-maximum-loss-and-the-maximum-daily-loss-in-the-high-stakes-program/": {
+  "hash": "a1c6fdc88961cee8",
+  "len": 5780,
+  "date": "2026-12-20"
+ },
+ "the5ers|https://the5ers.com/faqs/which-trading-platform-do-you-use/": {
+  "hash": "7645e4d0d9cc3d89",
+  "len": 6216,
+  "date": "2026-12-20"
+ },
+ "the5ers|https://www.the5ers.com/faqs/prohibited-trading-practices/": {
+  "hash": "efdfd73518be5490",
+  "len": 15496,
+  "date": "2026-12-20"
+ },
+ "the5ers|https://the5ers.com/faqs/can-i-use-an-ea-expert-advisor-can-i-set-a-stealth-mode-stop-loss/": {
+  "hash": "c84581eaeb19f531",
+  "len": 5637,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/8284197-trading-combine-parameters": {
+  "hash": "7f01b4b71405ea92",
+  "len": 8675,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/8284204-what-is-the-maximum-loss-limit": {
+  "hash": "ce3bf85e800bb457",
+  "len": 8563,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/8284215-express-funded-account-parameters": {
+  "hash": "b8bc70b1508503ba",
+  "len": 7394,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/10657969-live-funded-account-parameters": {
+  "hash": "6172a0754a41fecf",
+  "len": 10483,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/8284208-consistency-at-topstep": {
+  "hash": "a1b4b7d57b03ffd8",
+  "len": 6853,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/8284233-topstep-payout-policy": {
+  "hash": "c5d8dcf5e4a3b811",
+  "len": 14052,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/10490293-daily-loss-limit-in-the-trading-combine-and-express-funded-account": {
+  "hash": "61315911e5df773c",
+  "len": 6972,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/8284206-when-and-what-products-can-i-trade": {
+  "hash": "15884efa31a93c60",
+  "len": 4962,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/10296582-prohibited-conduct": {
+  "hash": "091411c6af96e50b",
+  "len": 6366,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/10305426-prohibited-trading-strategies-at-topstep": {
+  "hash": "38703d0639038507",
+  "len": 4509,
+  "date": "2026-12-20"
+ },
+ "topstep|https://help.topstep.com/en/articles/8284116-am-i-eligible-to-trade-with-topstep": {
+  "hash": "34993a60f20d1ed5",
+  "len": 11622,
+  "date": "2026-12-20"
+ },
+ "trade-the-pool|https://tradethepool.com/the-program/": {
+  "hash": "d3f9c663b679157f",
+  "len": 54372,
+  "date": "2026-12-20"
+ },
+ "trade-the-pool|https://tradethepool.com/program-terms/": {
+  "hash": "606ca8a9cc267604",
+  "len": 40648,
+  "date": "2026-12-20"
+ },
+ "trade-the-pool|https://tradethepool.com/fundamental/stock-prop-firms-explained": {
+  "hash": "34f756fe64b290fe",
+  "len": 20981,
+  "date": "2026-12-20"
+ },
+ "tradefundrr-options|https://tradefundrr.com/options-trader-funding/prop/faq/": {
+  "hash": "a596d2532d9e7228",
+  "len": 10991,
+  "date": "2026-12-20"
+ },
+ "vanquish-trader|https://www.vanquishtrader.com/stock-prop-firms": {
+  "hash": "798c415cc5b1eaa8",
+  "len": 10694,
+  "date": "2026-12-20"
+ },
+ "vanquish-trader|https://support.vanquishtrader.com/en/articles/11585998-advanced-options-plan-evaluation-rules-overview": {
+  "hash": "26e1d6e4852b6aae",
+  "len": 2021,
+  "date": "2026-12-20"
+ },
+ "vanquish-trader|https://support.vanquishtrader.com/en/articles/10907997-advanced-options-pricing": {
+  "hash": "7fabfbf7a654643f",
+  "len": 1443,
+  "date": "2026-12-20"
+ },
+ "vanquish-trader|https://support.vanquishtrader.com/en/articles/10910750-payout-faqs": {
+  "hash": "671aff5a3a6331e6",
+  "len": 6154,
+  "date": "2026-12-20"
+ }
+}

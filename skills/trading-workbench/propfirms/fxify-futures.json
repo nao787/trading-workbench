@@ -1,0 +1,138 @@
+{
+  "name": "FXIFY Futures (now Futureify)",
+  "slug": "fxify-futures",
+  "market": [
+    "futures"
+  ],
+  "website": "https://futureify.com",
+  "sources": [
+    {
+      "url": "https://futureify.com/",
+      "what": "current site, redirect target of fxifyfutures.com, 'Backed by FXIFY'",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://fxify.com/",
+      "what": "FXIFY homepage, futures section links to fxifyfutures.com",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://intercom.help/fxify-futures/en/articles/10235835-maximum-loss-limit-mll-at-fxify-futures",
+      "what": "OLD help article (Standard/Expert/Sim Live); help center now shows empty",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://intercom.help/fxify-futures/en/articles/10235841-daily-drawdown-limit-at-fxify-futures",
+      "what": "OLD daily drawdown article",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://intercom.help/fxify-futures/en/articles/10236826-fxify-futures-payout-policy-for-standard-and-expert-accounts",
+      "what": "OLD payout policy",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://intercom.help/fxify-futures/en/articles/10236063-funded-account-parameters",
+      "what": "OLD funded parameters",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "NinjaTrader",
+    "Tradovate",
+    "TradingView"
+  ],
+  "data_feed": null,
+  "instruments": "futures",
+  "account_models": [
+    {
+      "name": "Flex 50K (current, one-step; 100K/150K also)",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 1750,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "100K: target 6000, DD 3250; 150K: target 9000, DD 4500"
+      },
+      "daily_loss_limit": "1000 (soft breach); 100K 2000, 150K 3000",
+      "consistency_rule": "50% evaluation, 40% funded",
+      "min_trading_days": null,
+      "max_contracts": "3 minis / 30 micros (100K 6/60, 150K 10/100)",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Price not recorded: see the official page."
+    },
+    {
+      "name": "Direct 50K (instant funded; 25K/100K/150K also)",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 1750,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "25K DD 1000 no DLL; 100K DD 3250; 150K DD 4500. Profit goal is a payout goal (25K 1500, 100K 6000, 150K 9000)"
+      },
+      "daily_loss_limit": "1000 (25K none, 100K 2000, 150K 2500)",
+      "consistency_rule": "25%",
+      "min_trading_days": null,
+      "max_contracts": "3 minis / 30 micros",
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Price not recorded: see the official page."
+    },
+    {
+      "name": "Legacy Standard / Expert / Sim Live (old help center)",
+      "start_balance": 50000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": null,
+        "locks_at": "starting balance once balance reaches +4%",
+        "notes": "Standard 4% of start (2000/4000/6000 for 50/100/150K); Expert 2500/4500/6000; Sim Live 600/1200/2400/3000 for 15/30/60/80K. Old article does not say if unrealized counts."
+      },
+      "daily_loss_limit": "Standard 2% (1000 on 50K), Expert 3% (1500 on 50K), Sim Live 2.5%",
+      "consistency_rule": "Standard 30%, Expert 40% funded, Sim Live 20%",
+      "min_trading_days": null,
+      "max_contracts": null,
+      "time_limit_days": null,
+      "price": null,
+      "price_note": "Unclear whether these legacy programs are still sold; the old help center is now empty"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "90% (100% with paid add-on) on Futureify; legacy example used 80%",
+    "payout_conditions": "Flex: request every 5 winning days (winning day 150/200/250 by size), up to 50% of profit with caps 2000/2500/3000; Direct: any time once requirements met, 500 minimum, cap 1000-3500 by size; paid via Rise. Legacy: every 14 days, buffer zone required, tiered withdrawal share 60% rising to 100% from payout 5.",
+    "min_payout": "Flex 500/1000/1500 by size; Direct 500",
+    "payout_frequency": "Flex every 5 winning days; legacy every 14 days",
+    "payout_cap_note": "Legacy lifetime cap 5000 (50K), 10000 (100K), 15000 (150K) before review for live transition",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": null,
+    "overnight_holding": "forbidden",
+    "must_flat_before": null,
+    "bots_ea_policy": "EAs and automated bots allowed per Futureify homepage",
+    "copy_trading_policy": "Copy trading allowed per Futureify homepage; max 5 accounts across evaluation and funded",
+    "scalping_limits": null,
+    "other_prohibited": [
+      "inactivity: at least one trade every 3 weeks"
+    ]
+  },
+  "confidence": "low",
+  "missing": [
+    "relationship FXIFY Futures to Futureify only stated as 'Backed by FXIFY'",
+    "Futureify FAQ and T&C pages not read",
+    "news rules",
+    "flat time",
+    "US client acceptance",
+    "min trading days",
+    "whether unrealized counts",
+    "list prices"
+  ]
+}

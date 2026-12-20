@@ -1,0 +1,246 @@
+{
+  "name": "Alpha Futures",
+  "slug": "alpha-futures",
+  "market": [
+    "futures"
+  ],
+  "website": "https://alpha-futures.com",
+  "sources": [
+    {
+      "url": "https://help.alpha-futures.com/en/collections/9730678-trading-rules-and-parameters",
+      "what": "rules collection index",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/9491999-maximum-loss-limit-mll",
+      "what": "MLL",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/9492014-daily-loss-guard",
+      "what": "daily loss guard",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/9492048-consistency-rule",
+      "what": "consistency",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/9492051-payout-policy",
+      "what": "payout policy",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/9492063-news-trading-policy",
+      "what": "news policy",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/9508585-prohibited-trading-practices",
+      "what": "prohibited practices",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/10573989-copy-trading",
+      "what": "copy trading",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/12757982-inactivity-rule",
+      "what": "inactivity",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/11632512-standard-account-overview",
+      "what": "Standard",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/11634907-advanced-account-overview",
+      "what": "Advanced",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/11771813-zero-account-overview",
+      "what": "Zero",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/15838742-direct-account-overview",
+      "what": "Direct",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/18783028-alpha-daily-account-overview",
+      "what": "Daily",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://help.alpha-futures.com/en/articles/19007898-static-account-overview",
+      "what": "Static",
+      "fetched": "2026-12-20"
+    }
+  ],
+  "last_checked": "2026-12-20",
+  "us_clients_accepted": null,
+  "platforms": [
+    "AlphaTrader (proprietary)",
+    "third-party trade copiers such as Tradecopia are compatible"
+  ],
+  "data_feed": null,
+  "instruments": "futures, minis and micros (CME products)",
+  "account_models": [
+    {
+      "name": "Standard 50K (100K/150K also)",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "starting balance once EOD balance gains 4%",
+        "notes": "Trails the highest EOD balance; floating equity still counts toward a breach. No account uses intraday trailing. 100K: target 6000, MLL 3000; 150K: target 9000, MLL 4500."
+      },
+      "daily_loss_limit": "Daily Loss Guard 1000 (2%), soft breach, none during evaluation; 100K 2000, 150K 3000",
+      "consistency_rule": "50% on evaluation, 40% on qualified",
+      "min_trading_days": null,
+      "max_contracts": "5 minis / 50 micros (100K 10/100, 150K 15/150)",
+      "time_limit_days": null,
+      "price": 129,
+      "price_note": "USD monthly subscription; reset 109; 100K 239/199; 150K 349/289"
+    },
+    {
+      "name": "Advanced 50K (100K/150K also)",
+      "start_balance": 50000,
+      "profit_target": 4000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 1750,
+        "includes_unrealized": true,
+        "locks_at": "starting balance",
+        "notes": "100K: target 8000, MLL 3500; 150K: target 12000, MLL 5250"
+      },
+      "daily_loss_limit": null,
+      "consistency_rule": "40% on evaluation only; none on qualified",
+      "min_trading_days": null,
+      "max_contracts": "5 minis / 50 micros (100K 10/100, 150K 15/150)",
+      "time_limit_days": null,
+      "price": 209,
+      "price_note": "USD monthly; reset 189; 100K 349/319; 150K 489/449; activation 0; no news restrictions"
+    },
+    {
+      "name": "Zero 25K/50K/100K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "starting balance",
+        "notes": "25K: target 1500, MLL 1000; 100K: target 6000, MLL 3000"
+      },
+      "daily_loss_limit": "Daily Loss Guard 2% of start: 25K 500, 50K 1000, 100K 2000",
+      "consistency_rule": "none on evaluation (can pass in one day); 40% on qualified",
+      "min_trading_days": null,
+      "max_contracts": "25K 1 mini/10 micros, 50K 3/30, 100K 6/60",
+      "time_limit_days": null,
+      "price": 169,
+      "price_note": "USD monthly for 50K; 25K 89, 100K 279; resets 79/149/249"
+    },
+    {
+      "name": "Direct (instant funded) 50K",
+      "start_balance": 50000,
+      "profit_target": null,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": true,
+        "locks_at": "starting balance",
+        "notes": "25K MLL 1000, 100K 3000, 150K 4500; DLG 25K 500, 50K 1000, 100K 2000, 150K 3000"
+      },
+      "daily_loss_limit": "Daily Loss Guard 1000 on 50K",
+      "consistency_rule": "20%",
+      "min_trading_days": null,
+      "max_contracts": "50K 4 minis/40 micros; 25K 2/20; 100K 8/80; 150K 10/100",
+      "time_limit_days": null,
+      "price": 519,
+      "price_note": "USD one-time for 50K; 25K 349, 100K 689, 150K 859; first withdrawal needs profit target 3000 (50K), later 2000"
+    },
+    {
+      "name": "Daily 50K",
+      "start_balance": 50000,
+      "profit_target": 4000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 1750,
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "MLL type not stated on the Daily page; general MLL article says all accounts are EOD trailing"
+      },
+      "daily_loss_limit": "none",
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": "3 minis / 30 micros",
+      "time_limit_days": null,
+      "price": 329,
+      "price_note": "USD one-time; reset 299"
+    },
+    {
+      "name": "Static 5K/10K/15K (limited time)",
+      "start_balance": 10000,
+      "profit_target": 800,
+      "drawdown": {
+        "type": "static",
+        "amount": 400,
+        "includes_unrealized": null,
+        "locks_at": "no trailing at all",
+        "notes": "5K: target 400, MLL 200; 15K: target 1200, MLL 600; micros only 5/10/15"
+      },
+      "daily_loss_limit": "none",
+      "consistency_rule": null,
+      "min_trading_days": null,
+      "max_contracts": "10 micros on 10K",
+      "time_limit_days": null,
+      "price": 110,
+      "price_note": "USD for 10K (5K 70, 15K 190); page says both one-time and monthly-subscription link, unclear; no reset; max 5 accounts"
+    }
+  ],
+  "funded_stage": {
+    "profit_split": "90%",
+    "payout_conditions": "Up to 4 withdrawals per month; request up to 50% of profit; need 5 winning days of 200 USD or more between requests (not on Direct, which needs a withdrawal profit target and 20% consistency). Consistency on qualified: Zero/Standard 40%, Direct 20%, Advanced none; failing it only blocks payout.",
+    "min_payout": "Zero 200, Standard 500, Advanced 1000, Direct 500, Static 200",
+    "payout_frequency": "up to 4 per month",
+    "payout_cap_note": "Max per request: Advanced 15000; Zero 1000/1500/2500 (25/50/100K); Standard 3000/4000/5000 (50/100/150K); Direct 1000/2000/2500/3000; Static 2000/2500/3000",
+    "lifetime_payout_limit_note": null
+  },
+  "trading_rules": {
+    "news_trading": "restricted",
+    "overnight_holding": null,
+    "must_flat_before": null,
+    "bots_ea_policy": "AI, bots and fully automated trading prohibited on all account types; semi-automated signal indicators allowed only if you place, monitor and manage every trade manually",
+    "copy_trading_policy": "Copy trading allowed if one user (the account holder) places the trades; group trading, reverse trading and automation prohibited; third-party copiers like Tradecopia work",
+    "scalping_limits": "Tick scalping (under 10 ticks and under 2 minutes) prohibited as a pattern; more than 100 trades per day not accepted",
+    "other_prohibited": [
+      "hedging across accounts or NQ vs MNQ on one account",
+      "group trading and sharing devices",
+      "VPN to hide IP (VPS allowed)",
+      "order book spamming",
+      "exploiting zero slippage with tight brackets",
+      "account rolling or stacking",
+      "using Daily Loss Guard as stop",
+      "max leverage on one position",
+      "inactivity: at least one trade per 10 trading days or history is archived"
+    ]
+  },
+  "confidence": "high",
+  "missing": [
+    "flat-by time (not on overview pages)",
+    "overnight rule",
+    "US client acceptance",
+    "min trading days",
+    "platform list on rules pages",
+    "Alpha Prime collection (3 articles) not read",
+    "scaling plan, max allocation, price limit articles not read"
+  ]
+}
