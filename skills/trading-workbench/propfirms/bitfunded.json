@@ -7,13 +7,18 @@
   "website": "https://www.bitfunded.com",
   "sources": [
     {
-      "url": "https://bitfunded.gitbook.io/support/introduction/prohibited-trading-strategies",
-      "what": "prohibited strategies",
+      "url": "https://bitfunded.gitbook.io/support/introduction/challenge-type",
+      "what": "packages and prices",
       "fetched": "2026-12-20"
     },
     {
-      "url": "https://bitfunded.gitbook.io/support/introduction/challenge-type.md",
-      "what": "challenge types and prices",
+      "url": "https://bitfunded.gitbook.io/support/introduction/challenge-and-trader-stage",
+      "what": "targets, loss limits, profit share per program",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://bitfunded.gitbook.io/support/introduction/restricted-trading-practices",
+      "what": "restricted practices, holding limits, payout penalties",
       "fetched": "2026-12-20"
     },
     {
@@ -31,27 +36,88 @@
   "instruments": "Crypto perpetual-style pairs plus a few others (XAU, XAG, TSLA named in holding limits). No options stated.",
   "account_models": [
     {
-      "name": "One Step / One Step Express / Two Steps / Instant Funding",
-      "start_balance": "2500 to 150000",
-      "profit_target": null,
+      "name": "One Step",
+      "start_balance": "5000 to 150000 USDT (Instant: 2500 and 5000)",
+      "profit_target": "10% (one stage)",
       "drawdown": {
         "type": "other",
-        "amount": null,
+        "amount": "6%",
         "includes_unrealized": null,
         "locks_at": null,
-        "notes": "Drawdown and targets not on pages read."
+        "notes": "Exact calculation basis (balance vs equity, static vs trailing) not stated on the pages read."
       },
-      "daily_loss_limit": null,
+      "daily_loss_limit": "4%",
       "consistency_rule": null,
-      "min_trading_days": "each stage needs at least 2 closed trades (3 for Instant), each open 10+ minutes",
+      "min_trading_days": "none (each stage needs at least 2 closed trades held 10+ minutes; Instant 3)",
       "max_contracts": "max 5 open positions; exposure below 65% of margin (55% Instant)",
-      "time_limit_days": null,
-      "price": "e.g. 5K: 99 (1-step), 39 (Express), 79 (2-step); 100K: 999 / 399 / 799; Instant 2.5K 149, 5K 299",
-      "price_note": "USDT one-time"
+      "time_limit_days": "unlimited",
+      "price": "5K: 99, 50K: 499, 150K: 1399",
+      "price_note": "USDT one-time fee as listed on the challenge-type page",
+      "notes": "Leverage 1:5; trader stage keeps the same loss limits."
+    },
+    {
+      "name": "One Step Express",
+      "start_balance": "5000 to 150000 USDT (Instant: 2500 and 5000)",
+      "profit_target": "9% (one stage)",
+      "drawdown": {
+        "type": "other",
+        "amount": "3%",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Exact calculation basis (balance vs equity, static vs trailing) not stated on the pages read."
+      },
+      "daily_loss_limit": "3%",
+      "consistency_rule": null,
+      "min_trading_days": "none (each stage needs at least 2 closed trades held 10+ minutes; Instant 3)",
+      "max_contracts": "max 5 open positions; exposure below 65% of margin (55% Instant)",
+      "time_limit_days": "0 (no limit stated)",
+      "price": "5K: 39, 50K: 199, 150K: 549",
+      "price_note": "USDT one-time fee as listed on the challenge-type page",
+      "notes": "Leverage 1:5."
+    },
+    {
+      "name": "Two Steps",
+      "start_balance": "5000 to 150000 USDT (Instant: 2500 and 5000)",
+      "profit_target": "8% stage 1, 5% stage 2",
+      "drawdown": {
+        "type": "other",
+        "amount": "10% stage 1, 8% stage 2 and trader stage",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Exact calculation basis (balance vs equity, static vs trailing) not stated on the pages read."
+      },
+      "daily_loss_limit": "5%",
+      "consistency_rule": null,
+      "min_trading_days": "none (each stage needs at least 2 closed trades held 10+ minutes; Instant 3)",
+      "max_contracts": "max 5 open positions; exposure below 65% of margin (55% Instant)",
+      "time_limit_days": "unlimited",
+      "price": "5K: 79, 50K: 399, 150K: 1099",
+      "price_note": "USDT one-time fee as listed on the challenge-type page",
+      "notes": "Leverage 1:5. Activation fee refunded with the third withdrawal (stated for individually bought challenges only)."
+    },
+    {
+      "name": "Instant Funding",
+      "start_balance": "5000 to 150000 USDT (Instant: 2500 and 5000)",
+      "profit_target": "none",
+      "drawdown": {
+        "type": "other",
+        "amount": "6%",
+        "includes_unrealized": null,
+        "locks_at": null,
+        "notes": "Exact calculation basis (balance vs equity, static vs trailing) not stated on the pages read."
+      },
+      "daily_loss_limit": "3%",
+      "consistency_rule": null,
+      "min_trading_days": "none (each stage needs at least 2 closed trades held 10+ minutes; Instant 3)",
+      "max_contracts": "max 5 open positions; exposure below 65% of margin (55% Instant)",
+      "time_limit_days": "0 (no limit stated)",
+      "price": "2.5K: 149, 5K: 299",
+      "price_note": "USDT one-time fee as listed on the challenge-type page",
+      "notes": "Leverage 1:5; profit share 60%."
     }
   ],
   "funded_stage": {
-    "profit_split": null,
+    "profit_split": "80% on One Step, One Step Express and Two Steps trader stages; 60% on Instant Funding",
     "payout_conditions": "Trader Stage only; profit-sharing date default 30 days after first trade (2-60 day range); positions settled on that date; Instant Funding: 2nd+ payouts need 5% profit; KYC after 10000 cumulative profit.",
     "min_payout": "none stated (Instant first payout none)",
     "payout_frequency": "up to 2 payouts per 30 days per challenge",
@@ -67,21 +133,19 @@
     "scalping_limits": null,
     "other_prohibited": [
       "all-in risk concentration",
+      "excessive risk concentration: payout penalties of 50-70% depending on the share of margin used",
+      "exploiting pricing/execution inefficiencies",
       "hedging across accounts",
       "multiple accounts or sharing access",
-      "exploiting pricing/execution inefficiencies",
       "trading without reasonable SL/TP"
     ]
   },
-  "confidence": "low",
+  "confidence": "medium",
   "missing": [
-    "profit targets",
-    "drawdown and daily loss",
-    "profit split (payout review text implies 80%, not stated plainly)",
-    "leverage",
-    "bot policy",
+    "bot / EA policy",
+    "news trading policy",
     "US eligibility",
-    "restricted trading practices page and trader-stage pages not read",
+    "how the loss limits are calculated (balance vs equity, trailing vs static)",
     "regulatory status disputed by third parties"
   ]
 }
