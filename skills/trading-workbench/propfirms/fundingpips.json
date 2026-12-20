@@ -8,7 +8,7 @@
   "sources": [
     {
       "url": "https://help.fundingpips.com/hc/en-us/articles/34502027344017-2-Step-Pro-Model",
-      "what": "2 Step Pro model summary (read from the rendered page; text extraction was blocked)",
+      "what": "2 Step Pro model page (collapsed sections read from the rendered page)",
       "fetched": "2026-12-20"
     },
     {
@@ -36,20 +36,20 @@
       "start_balance": "5000 to 200000 (six sizes)",
       "profit_target": "6% in phase 1 and phase 2",
       "drawdown": {
-        "type": "other",
-        "amount": "6% max loss limit",
+        "type": "static",
+        "amount": "6% of the starting account size",
         "includes_unrealized": null,
         "locks_at": null,
-        "notes": "Whether the loss limit is balance- or equity-based and whether it is static was not read: check the Trading Objectives page."
+        "notes": "Hard breach: the account closes immediately. The page states the limit is static."
       },
-      "daily_loss_limit": "3%",
+      "daily_loss_limit": "3% of the higher of the day's starting balance or equity (hard breach)",
       "consistency_rule": null,
       "min_trading_days": "none per phase (older accounts: 1 day)",
       "max_contracts": null,
       "time_limit_days": null,
       "price": null,
       "price_note": "Price not recorded: see the official page.",
-      "notes": " Legacy note: accounts bought before 2026-08-26 and existing Phase 1 accounts keep a 1-day minimum."
+      "notes": "Phase 1 and 2: 6% profit target each, no minimum trading days; then a Master account with no profit target. Sizes 5K to 200K. Inactivity: at least one fully closed trade in any 30-day window (hard breach). Evaluation: news trading and overnight/weekend holding allowed. Master: news windows apply (5 minutes before to 5 after high-impact news, profit from trades opened or closed in the window is deducted; soft breach), and open trades are auto-closed daily and over the weekend unless the Swing add-on is active. A paid reset can be bought on the dashboard for 7 calendar days after a breach (conditions on the Account Reset page)."
     },
     {
       "name": "2-Step Standard (legacy page)",
@@ -95,9 +95,9 @@
     "EA/bot and copy-trading policy",
     "US eligibility",
     "all fields from direct official pages: help.fundingpips.com and fundingpips.com/trading-objectives blocked automated fetch (403/429), so data is from search-result summaries of official domains",
-    "balance vs equity basis for daily and max loss",
-    "loss-limit definitions (balance vs equity, static vs trailing)",
     "min payout and split per model (official page)",
-    "platforms, US eligibility, restricted countries"
+    "platforms",
+    "platforms, US eligibility, restricted countries",
+    "reward conditions behind '80% or 100%'"
   ]
 }
