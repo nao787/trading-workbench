@@ -45,7 +45,7 @@ Located in `scripts/` next to this file.
 - `econ_filter.py` - trades near scheduled events versus away (you supply the event dates).
 - `report.py` - one self-contained HTML report (numbers, equity curve, months, warnings).
 - `journal_review.py` - what rule-breaking costs, from your own journal.
-- References: `contracts.csv` (point/tick values), `strategy-templates.md`, `trading-plan-template.md`.
+- References: `contracts.csv` (point/tick values, checked against CME spec pages 2026-12-20; re-check before relying on it), `strategy-templates.md`, `trading-plan-template.md`.
 - `lint_propfirms.py` / `build_prop_table.py` - validate the firm data / regenerate its overview.
 - `check_updates.py` - watches the official rule pages in `propfirms/` for changes.
 
