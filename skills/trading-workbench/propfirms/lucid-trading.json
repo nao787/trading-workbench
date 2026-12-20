@@ -184,11 +184,11 @@
   "confidence": "medium",
   "missing": [
     "prices",
-    "LucidFlex eval drawdown type/DLL amounts",
     "LucidDirect and LucidDaily account parameters",
     "LucidPro eval consistency and min days",
     "data feed and platform list",
     "terms of use page blocked (403); bot/copy statement for terms only via search snippet",
-    "Flex payout cap wording inconsistent (50% of balance vs profit)"
+    "Flex payout cap wording inconsistent (50% of balance vs profit)",
+    "LucidFlex daily loss limit amounts (optional add-on)"
   ]
 }

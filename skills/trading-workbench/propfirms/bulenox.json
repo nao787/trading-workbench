@@ -138,19 +138,19 @@
     }
   ],
   "funded_stage": {
-    "profit_split": "90% (homepage and FAQ)",
+    "profit_split": "90/10 in the trader's favour (FAQ)",
     "payout_conditions": "Consistency rule exists (best day limited relative to payout-period profit); percentage per account type is in help center sections not retrieved. Fast Track and Momentum: daily payout requests; Master: processed Wednesdays per FAQ search snippet.",
     "min_payout": null,
-    "payout_frequency": "daily on Fast Track/Momentum; weekly on Master (snippet)",
+    "payout_frequency": "Request any day; Fast Track and Momentum processed the same day, regular Master accounts every Wednesday (FAQ)",
     "payout_cap_note": "Fast Track page has a Payout Limits section but content not retrieved",
     "lifetime_payout_limit_note": null
   },
   "trading_rules": {
-    "news_trading": "allowed",
+    "news_trading": "allowed (FAQ: no blackout windows, no forced closing, no penalties)",
     "overnight_holding": "forbidden",
     "must_flat_before": "15:59 CT (trading day 17:00 to 16:00 CT)",
-    "bots_ea_policy": null,
-    "copy_trading_policy": null,
+    "bots_ea_policy": "FAQ: bots, algorithms and trade copiers are permitted. Only user-built tools for the account owner's personal use; commercial, shared, rented or publicly distributed automation tools are not allowed. Connecting to Rithmic through third-party API or composite software costs an extra 100 per month. No support or responsibility for these tools.",
+    "copy_trading_policy": "Trade copiers permitted under the same conditions as bots (FAQ).",
     "scalping_limits": null,
     "other_prohibited": [
       "Rithmic third-party API / Trader Composite software connection costs 100 USD per month"
@@ -160,11 +160,11 @@
   "missing": [
     "Master account rules and consistency percentage",
     "payout caps and minimums",
-    "bot/EA and copy trading policy",
     "US client acceptance",
     "Qualification EOD amounts",
     "Momentum details",
     "daily loss on Qualification trailing (table says None)",
-    "terms PDF not read"
+    "terms PDF not read",
+    "consistency percentage per account type (FAQ points to the Help Center pages for Fast Track, Momentum and Master)"
   ]
 }
