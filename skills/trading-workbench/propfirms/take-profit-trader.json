@@ -7,120 +7,137 @@
   "website": "https://takeprofittrader.com",
   "sources": [
     {
-      "url": "https://takeprofittrader.com/",
-      "what": "homepage with plan summary",
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15169070804125-Rule-1-Hit-Your-Profit-Target",
+      "what": "profit targets by size",
       "fetched": "2026-12-20"
     },
     {
-      "url": "https://try.takeprofittrader.com/TPT-FAQs-nf30r2-0526",
-      "what": "official FAQ (dated 05/26 in URL)",
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15170265979165-Rule-3-Stay-Within-Your-Drawdown-and-Daily-Loss-Limit",
+      "what": "drawdown types, amounts, daily loss limit",
       "fetched": "2026-12-20"
     },
     {
-      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us",
-      "what": "help center (returned 403 to fetcher; only search snippets seen)",
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15170347090461-Rule-4-Trade-Approved-Products-During-Approved-Hours",
+      "what": "trading hours, auto-close time",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15170316538013-Rule-5-Be-Consistent",
+      "what": "minimum days and consistency rule",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/30331694826909-Rule-6-No-Counter-Positions",
+      "what": "counter-position rule",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15171769361053-PRO-Account-Rules",
+      "what": "PRO account rules incl. bot ban",
+      "fetched": "2026-12-20"
+    },
+    {
+      "url": "https://takeprofittraderhelp.zendesk.com/hc/en-us/articles/15172219527581-PRO-Account-Profit-Split-Withdrawal-Rules",
+      "what": "profit split and buffer zone",
       "fetched": "2026-12-20"
     }
   ],
   "last_checked": "2026-12-20",
   "us_clients_accepted": null,
   "platforms": [
-    "NinjaTrader",
-    "TradingView",
-    "Tradovate",
-    "Rithmic",
-    "CQG"
+    "NinjaTrader (activation article references it; other platforms not read)"
   ],
   "data_feed": null,
-  "instruments": "CME futures (minis and micros)",
+  "instruments": "Most futures on CME, CBOT, NYMEX and COMEX (permitted-products list not read)",
   "account_models": [
     {
-      "name": "Intraday plan (Test / PRO / PRO+)",
-      "start_balance": null,
-      "profit_target": null,
+      "name": "Test, Intraday plan 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
       "drawdown": {
         "type": "trailing-intraday",
-        "amount": null,
+        "amount": 2000,
         "includes_unrealized": true,
-        "locks_at": "stops trailing when it reaches the starting balance (help-center snippet)",
-        "notes": "Help-center snippet states intraday trailing at every stage of this plan; unrealized profit raises the floor."
+        "locks_at": "starting balance (stops trailing when the minimum balance reaches it)",
+        "notes": "Enforced: touching the minimum account balance liquidates the account."
       },
-      "daily_loss_limit": null,
-      "consistency_rule": "Test: best day must stay below 50% of the profit target (does not fail the account, keep trading); none on PRO/PRO+",
+      "daily_loss_limit": "none",
+      "consistency_rule": "best day must be below 50% of total net profit",
       "min_trading_days": 3,
-      "max_contracts": null,
-      "time_limit_days": null,
+      "max_contracts": 6,
+      "time_limit_days": "none",
       "price": null,
-      "price_note": "Test reset from 79 USD depending on size; PRO fee one-time 130 USD per homepage; monthly Test prices not shown on fetched pages"
+      "price_note": "Price not recorded: see the official page.",
+      "notes": "New sizes (after 2026-11-23): 25K target 1500 / drawdown 1000 / 3 contracts; 50K 3000 / 2000 / 6; 150K 9000 / 4500 / 12. Older accounts keep their original amounts (also 75K and 100K sizes existed)."
     },
     {
-      "name": "Classic plan (Test / PRO / PRO+)",
-      "start_balance": null,
-      "profit_target": null,
-      "drawdown": {
-        "type": "other",
-        "amount": null,
-        "includes_unrealized": null,
-        "locks_at": null,
-        "notes": "Mixed: EOD trailing in Test, switches to intraday trailing on PRO. FAQ also says new PRO+ live accounts use EOD drawdown since June 30."
-      },
-      "daily_loss_limit": null,
-      "consistency_rule": "same as above",
-      "min_trading_days": 3,
-      "max_contracts": null,
-      "time_limit_days": null,
-      "price": null,
-      "price_note": null
-    },
-    {
-      "name": "EOD plan (Test / PRO / PRO+)",
-      "start_balance": null,
-      "profit_target": null,
+      "name": "Test, Classic plan 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
       "drawdown": {
         "type": "trailing-eod",
-        "amount": null,
+        "amount": 2000,
         "includes_unrealized": false,
-        "locks_at": null,
-        "notes": "Homepage mentions a fixed daily loss limit for EOD but comparison tables show none; unclear."
+        "locks_at": "starting balance (stops trailing when the minimum balance reaches it)",
+        "notes": "Enforced: touching the minimum account balance liquidates the account."
       },
-      "daily_loss_limit": null,
-      "consistency_rule": "same as above",
+      "daily_loss_limit": "none",
+      "consistency_rule": "best day must be below 50% of total net profit",
       "min_trading_days": 3,
-      "max_contracts": null,
-      "time_limit_days": null,
+      "max_contracts": 6,
+      "time_limit_days": "none",
       "price": null,
-      "price_note": null
+      "price_note": "Price not recorded: see the official page.",
+      "notes": "Test drawdown is end-of-day; the PRO account on the Classic plan uses an intraday trailing drawdown."
+    },
+    {
+      "name": "Test, EOD plan 50K",
+      "start_balance": 50000,
+      "profit_target": 3000,
+      "drawdown": {
+        "type": "trailing-eod",
+        "amount": 2000,
+        "includes_unrealized": false,
+        "locks_at": "starting balance (stops trailing when the minimum balance reaches it)",
+        "notes": "Enforced: touching the minimum account balance liquidates the account."
+      },
+      "daily_loss_limit": 1000,
+      "consistency_rule": "best day must be below 50% of total net profit",
+      "min_trading_days": 3,
+      "max_contracts": 6,
+      "time_limit_days": "none",
+      "price": null,
+      "price_note": "Price not recorded: see the official page.",
+      "notes": "Daily loss limit tracked in real time incl. commissions. Soft breach (balance at or above start): trading resumes next day. Hard breach (balance below start): account fails. DLL by size: 25K 500, 50K 1000, 150K 2500."
     }
   ],
   "funded_stage": {
-    "profit_split": "PRO 80%, PRO+ 90%",
-    "payout_conditions": "Withdrawals from day one, daily, no minimum profitable days, no max withdrawal per FAQ. PRO has a buffer equal to the drawdown; profit above buffer is split 80/20; withdrawing from inside the buffer closes the account and splits that part 50%. PRO+ has no buffer. PRO+ needs at least one trade per week.",
+    "profit_split": "80/20 (trader keeps 80%) on PRO accounts",
+    "payout_conditions": "Withdrawals from day one at 80% once the balance reaches the buffer zone (starting balance plus the maximum drawdown, e.g. 52,000 on 50K); 50% of the buffer zone is paid after the account is closed. PRO accounts must trade at least one day per calendar month.",
     "min_payout": null,
-    "payout_frequency": "daily",
-    "payout_cap_note": "no withdrawal limit stated",
+    "payout_frequency": null,
+    "payout_cap_note": null,
     "lifetime_payout_limit_note": null
   },
   "trading_rules": {
-    "news_trading": "restricted",
-    "overnight_holding": null,
-    "must_flat_before": "5PM rule mentioned on homepage; session break 4PM-5PM CT; exact flat time not read",
-    "bots_ea_policy": null,
-    "copy_trading_policy": "Copy trading allowed: any number of Test accounts, up to 5 PRO and up to 5 PRO+ accounts at once",
+    "news_trading": "not stated on the pages read",
+    "overnight_holding": "forbidden",
+    "must_flat_before": "4:55 PM ET (positions are closed automatically then); trading day ends 5 PM ET and a new one starts at 6 PM ET",
+    "bots_ea_policy": "PRO Account Rules: no trading bots/algos, no automated or bot trading of any kind; all trades must be executed manually by the trader.",
+    "copy_trading_policy": "Opposite positions in the same or closely related products (e.g. ES vs MES) across accounts under the same beneficial control are prohibited and liquidate the accounts; copying is not otherwise addressed on the pages read.",
     "scalping_limits": null,
     "other_prohibited": [
-      "counter-position rule listed on homepage (details not read)",
-      "news trading on PRO/PRO+ banned around listed major events; Test allows news"
+      "holding positions through a limit-up/limit-down price limit on PRO accounts (account lost)",
+      "counter positions across accounts (Rule 6)"
     ]
   },
-  "confidence": "low",
+  "confidence": "high",
   "missing": [
-    "help-center articles (403)",
-    "account sizes per plan, profit targets, drawdown amounts",
-    "daily loss limits",
-    "bot/EA policy",
-    "US client acceptance (only that US payouts go via Plaid/ACH)",
-    "contract limits",
-    "exact flat time and overnight rule",
-    "prices per size"
+    "prices",
+    "US client eligibility",
+    "news-trading policy",
+    "permitted products list",
+    "payout frequency and minimum payout",
+    "Rule 2 position-size article (sizes taken from the drawdown page)"
   ]
 }

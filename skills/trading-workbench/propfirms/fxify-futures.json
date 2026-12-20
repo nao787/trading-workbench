@@ -91,23 +91,24 @@
       "profit_target": null,
       "drawdown": {
         "type": "trailing-eod",
-        "amount": 2000,
+        "amount": "Standard 4% of start (50K: 2000), Expert 4-5% (50K: 2500); Sim Live 3.5-4%",
         "includes_unrealized": null,
-        "locks_at": "starting balance once balance reaches +4%",
-        "notes": "Standard 4% of start (2000/4000/6000 for 50/100/150K); Expert 2500/4500/6000; Sim Live 600/1200/2400/3000 for 15/30/60/80K. Old article does not say if unrealized counts."
+        "locks_at": "starting balance once the end-of-day balance reaches start + drawdown (e.g. 50K Standard locks at 50,000 when the balance reaches 52,000)",
+        "notes": "Based on the highest end-of-day balance; breach liquidates the account. Whether unrealized P&L counts intraday was not stated."
       },
-      "daily_loss_limit": "Standard 2% (1000 on 50K), Expert 3% (1500 on 50K), Sim Live 2.5%",
-      "consistency_rule": "Standard 30%, Expert 40% funded, Sim Live 20%",
+      "daily_loss_limit": "Standard 2% of initial balance, Expert 3%, Sim Live 2.5% (soft: trading closed for the day, resumes next day)",
+      "consistency_rule": "Standard 30% (challenge and funded), Expert 40% (funded only), Sim Live 20%",
       "min_trading_days": null,
       "max_contracts": null,
       "time_limit_days": null,
       "price": null,
-      "price_note": "Unclear whether these legacy programs are still sold; the old help center is now empty"
+      "price_note": "Unclear whether these legacy programs are still sold; the old help center is now empty",
+      "notes": " Profit target for these legacy plans was not on the pages read."
     }
   ],
   "funded_stage": {
     "profit_split": "90% (100% with paid add-on) on Futureify; legacy example used 80%",
-    "payout_conditions": "Flex: request every 5 winning days (winning day 150/200/250 by size), up to 50% of profit with caps 2000/2500/3000; Direct: any time once requirements met, 500 minimum, cap 1000-3500 by size; paid via Rise. Legacy: every 14 days, buffer zone required, tiered withdrawal share 60% rising to 100% from payout 5.",
+    "payout_conditions": "Flex: request every 5 winning days (winning day 150/200/250 by size), up to 50% of profit with caps 2000/2500/3000; Direct: any time once requirements met, 500 minimum, cap 1000-3500 by size; paid via Rise. Legacy: every 14 days, buffer zone required, tiered withdrawal share 60% rising to 100% from payout 5. Legacy detail (help center, payout article dated 2026-05-19): buffer zone Standard 500/1000/1500 and Expert 1000/1500/2000 for 50K/100K/150K; request every 14 days; profit must exceed the buffer by at least 100.",
     "min_payout": "Flex 500/1000/1500 by size; Direct 500",
     "payout_frequency": "Flex every 5 winning days; legacy every 14 days",
     "payout_cap_note": "Legacy lifetime cap 5000 (50K), 10000 (100K), 15000 (150K) before review for live transition",
